@@ -1,8 +1,10 @@
 # Quartic growth for first variations given by one moving residue
 
-**Haibo Lu · Shanghai Institute of Technology · Preprint v1.0.0**
+**Haibo Lu · Shanghai Institute of Technology · Preprint v1.0.1 · 6 December 2026**
 
 [Read the 10-page preprint](paper.pdf) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
+
+**Version note:** v1.0.1 adds the author, date and an AI-use declaration (OpenAI GPT-6.2) to the PDF. The mathematical text, figures, references and certificate are unchanged.
 
 ## The question and the answer
 
@@ -38,4 +40,4 @@ Run `python3 -m pip install -r requirements-build.txt`, then `make pdf`. This al
 
 The paper compares the mechanism and its scope with [Lundberg's preprint](https://arxiv.org/abs/2612.01169v1), the [two-edge quartic construction](https://doi.org/10.5281/zenodo.24739282), and the [single-edge waterdrop construction](https://doi.org/10.5281/zenodo.24818843). These are lower-bound comparisons, not instances of the upper bound without matching Definition 1.1.
 
-**Suggested citation:** Haibo Lu, *Quartic growth for first variations given by one moving residue*, preprint, v1.0.0 (2026).
+**Suggested citation:** Haibo Lu, *Quartic growth for first variations given by one moving residue*, preprint, v1.0.1 (2026).

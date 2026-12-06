@@ -1,0 +1,6 @@
+Exact unit traces and flat bandwidth 6 verified. Physical degrees S=10, T=10, padded field D=24.
+Finite physical Jacobians U and V checked identically in z,t; at the marked pole U/V = A/B_z.
+Entire bracket: denominator differs from the midpoint pencil by < 10^-4 on the disk; one enclosed zero, no pole at the chart origin.
+Finite eta=2^-200: Re(residue) positive on the left, negative on the right; -1/40000 < d Re(residue)/dt < -1/100000 on the whole bracket.
+Actual first return, D=24 and epsilon=2^-750: opposite endpoint signs, one fixed point in the bracket, and 0 < multiplier < 1 certified.
+Common component, double zero, unshifted cubic, regularized circle, local radius, first positive bound and budgets D=28..20000 verified.

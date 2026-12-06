@@ -1,0 +1,4 @@
+/build/
+/replay.txt
+__pycache__/
+.venv/

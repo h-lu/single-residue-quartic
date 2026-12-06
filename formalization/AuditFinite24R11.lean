@@ -1,0 +1,195 @@
+import SingleResidueQuartic.Finite24Return
+
+-- New public theorems and analytic / dynamical definitions, together with
+-- the key exact R10 inputs used by the fixed-parameter comparison.
+
+-- ComplexPicard
+#print axioms SingleResidueQuartic.complexUnitIntegral
+#print axioms SingleResidueQuartic.norm_complexUnitIntegral_apply_le
+#print axioms SingleResidueQuartic.complexFlightDomain
+#print axioms SingleResidueQuartic.isOpen_complexFlightDomain
+#print axioms SingleResidueQuartic.pathArguments
+#print axioms SingleResidueQuartic.pathArguments_contDiff
+#print axioms SingleResidueQuartic.complexPathField
+#print axioms SingleResidueQuartic.complexPathField_apply
+#print axioms SingleResidueQuartic.complexPathField_contDiffAt
+#print axioms SingleResidueQuartic.complexPicardStep
+#print axioms SingleResidueQuartic.complexPicardStep_contDiffAt
+#print axioms SingleResidueQuartic.norm_sub_le_of_analytic_disk
+#print axioms SingleResidueQuartic.solution_of_complexPicardStep
+#print axioms SingleResidueQuartic.complexUnitIntegral_im_eq_zero
+#print axioms SingleResidueQuartic.pathField_bound
+#print axioms SingleResidueQuartic.picardStep_bound
+#print axioms SingleResidueQuartic.picardStep_lipschitz
+#print axioms SingleResidueQuartic.exists_quantitative_complexFlight
+#print axioms SingleResidueQuartic.complexPicard_fixed_real
+
+-- Finite24Angular
+#print axioms SingleResidueQuartic.Finite24.lambdaRadius
+#print axioms SingleResidueQuartic.Finite24.lambdaStar
+#print axioms SingleResidueQuartic.Finite24.initialRadius
+#print axioms SingleResidueQuartic.Finite24.fieldBound
+#print axioms SingleResidueQuartic.Finite24.perturbation
+#print axioms SingleResidueQuartic.Finite24.radiusC
+#print axioms SingleResidueQuartic.Finite24.angularX
+#print axioms SingleResidueQuartic.Finite24.angularV
+#print axioms SingleResidueQuartic.Finite24.angularPoint
+#print axioms SingleResidueQuartic.Finite24.angularZ
+#print axioms SingleResidueQuartic.Finite24.reflectedZ
+#print axioms SingleResidueQuartic.Finite24.angularValue
+#print axioms SingleResidueQuartic.Finite24.productPlus
+#print axioms SingleResidueQuartic.Finite24.productMinus
+#print axioms SingleResidueQuartic.Finite24.angularBase
+#print axioms SingleResidueQuartic.Finite24.complexK
+#print axioms SingleResidueQuartic.Finite24.complexN
+#print axioms SingleResidueQuartic.Finite24.angularPhi
+#print axioms SingleResidueQuartic.Finite24.energy_near_one
+#print axioms SingleResidueQuartic.Finite24.energy_re_pos
+#print axioms SingleResidueQuartic.Finite24.energy_norm_lower
+#print axioms SingleResidueQuartic.Finite24.radiusC_sq
+#print axioms SingleResidueQuartic.Finite24.radiusC_conj
+#print axioms SingleResidueQuartic.Finite24.radiusC_norm_sq
+#print axioms SingleResidueQuartic.Finite24.flat_coordinates_sq
+#print axioms SingleResidueQuartic.Finite24.angularZ_norm
+#print axioms SingleResidueQuartic.Finite24.reflectedZ_norm
+#print axioms SingleResidueQuartic.Finite24.angularPoint_eq_point
+#print axioms SingleResidueQuartic.Finite24.angularPoint_conj
+#print axioms SingleResidueQuartic.Finite24.reflected_value
+#print axioms SingleResidueQuartic.Finite24.angular_value_bounds
+#print axioms SingleResidueQuartic.Finite24.reflected_value_bounds
+#print axioms SingleResidueQuartic.Finite24.angular_coordinate_bounds
+#print axioms SingleResidueQuartic.Finite24.angularBase_lower
+#print axioms SingleResidueQuartic.Finite24.complexK_perturbation_bound
+#print axioms SingleResidueQuartic.Finite24.complexK_lower
+#print axioms SingleResidueQuartic.Finite24.angularPhi_bound
+#print axioms SingleResidueQuartic.Finite24.radiusC_analyticAt
+#print axioms SingleResidueQuartic.Finite24.angularPhi_analyticAt
+#print axioms SingleResidueQuartic.Finite24.energy_ofReal
+#print axioms SingleResidueQuartic.Finite24.radiusC_real
+#print axioms SingleResidueQuartic.Finite24.angularPoint_real
+#print axioms SingleResidueQuartic.Finite24.complexK_real
+#print axioms SingleResidueQuartic.Finite24.complexN_real
+#print axioms SingleResidueQuartic.Finite24.angularPhi_real
+#print axioms SingleResidueQuartic.Finite24.angularK_real_positive
+#print axioms SingleResidueQuartic.Finite24.perturbation_at_lambdaStar
+
+-- Finite24Flow
+#print axioms SingleResidueQuartic.Finite24.pathRadius
+#print axioms SingleResidueQuartic.Finite24.angleScale
+#print axioms SingleResidueQuartic.Finite24.turnAngle
+#print axioms SingleResidueQuartic.Finite24.tubeField
+#print axioms SingleResidueQuartic.Finite24.flowDomain
+#print axioms SingleResidueQuartic.Finite24.flowDomain_iff
+#print axioms SingleResidueQuartic.Finite24.isOpen_flowDomain
+#print axioms SingleResidueQuartic.Finite24.pathRadius_lt_tube
+#print axioms SingleResidueQuartic.Finite24.pathRadius_pos
+#print axioms SingleResidueQuartic.Finite24.fieldBound_nonneg
+#print axioms SingleResidueQuartic.Finite24.norm_angleScale_lt
+#print axioms SingleResidueQuartic.Finite24.picard_invariance_margin
+#print axioms SingleResidueQuartic.Finite24.picard_contraction_margin
+#print axioms SingleResidueQuartic.Finite24.tubeField_analytic
+#print axioms SingleResidueQuartic.Finite24.tubeField_bound
+#print axioms SingleResidueQuartic.Finite24.exists_angularFlow
+#print axioms SingleResidueQuartic.Finite24.angularFlow
+#print axioms SingleResidueQuartic.Finite24.angularFlow_analytic
+#print axioms SingleResidueQuartic.Finite24.angularFlow_norm
+#print axioms SingleResidueQuartic.Finite24.angularFlow_fixed
+#print axioms SingleResidueQuartic.Finite24.angularFlow_unique
+#print axioms SingleResidueQuartic.Finite24.angularFlow_in_tube
+#print axioms SingleResidueQuartic.Finite24.flowQuotient
+#print axioms SingleResidueQuartic.Finite24.flowQuotient_apply
+#print axioms SingleResidueQuartic.Finite24.flowQuotient_analytic
+#print axioms SingleResidueQuartic.Finite24.flowQuotient_norm
+#print axioms SingleResidueQuartic.Finite24.angularSolution
+#print axioms SingleResidueQuartic.Finite24.angularSolution_in_tube
+#print axioms SingleResidueQuartic.Finite24.continuous_angularSolution
+#print axioms SingleResidueQuartic.Finite24.angularSolution_start
+#print axioms SingleResidueQuartic.Finite24.angularSolution_equation
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_analytic
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_bound
+#print axioms SingleResidueQuartic.Finite24.angularSolution_endpoint
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_eq_div
+#print axioms SingleResidueQuartic.Finite24.angularFlow_real
+#print axioms SingleResidueQuartic.Finite24.angularSolution_real
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_real
+
+-- Finite24Comparison
+#print axioms SingleResidueQuartic.Finite24.width_lt_initialRadius
+#print axioms SingleResidueQuartic.Finite24.lambdaStar_pos
+#print axioms SingleResidueQuartic.Finite24.lambdaStar_lt_radius
+#print axioms SingleResidueQuartic.Finite24.real_fixed_parameters
+#print axioms SingleResidueQuartic.Finite24.angularFlow_zero
+#print axioms SingleResidueQuartic.Finite24.realDisplacement
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_zero_eq_residue
+#print axioms SingleResidueQuartic.Finite24.valueErrorCap
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_value_error_cap
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_value_error
+#print axioms SingleResidueQuartic.Finite24.displacementError
+#print axioms SingleResidueQuartic.Finite24.displacementError_analytic
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_derivative_error_complex
+#print axioms SingleResidueQuartic.Finite24.realDisplacement_hasDerivAt
+#print axioms SingleResidueQuartic.Finite24.zero_displacement_deriv_eq_residue
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_value_error_real
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_derivative_error_real
+#print axioms SingleResidueQuartic.Finite24.normalizedDisplacement_zero_complex
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_signs
+#print axioms SingleResidueQuartic.Finite24.fixed_displacement_slope
+#print axioms SingleResidueQuartic.Finite24.angularInputReturn
+#print axioms SingleResidueQuartic.Finite24.angularInputReturn_eq
+#print axioms SingleResidueQuartic.Finite24.angularInputReturn_hasDerivAt
+#print axioms SingleResidueQuartic.Finite24.angularInputReturn_multiplier
+#print axioms SingleResidueQuartic.Finite24.fixed_angularInputReturn_unique
+
+-- PositiveIntervalClock
+#print axioms SingleResidueQuartic.PositiveIntervalClock
+#print axioms SingleResidueQuartic.PositiveIntervalClock.phase_mem
+#print axioms SingleResidueQuartic.PositiveIntervalClock.phase_mem_open
+#print axioms SingleResidueQuartic.positiveIntervalClock
+
+-- Finite24Physical
+#print axioms SingleResidueQuartic.Finite24.realAngularState
+#print axioms SingleResidueQuartic.Finite24.realAngularPoint
+#print axioms SingleResidueQuartic.Finite24.realAngularSpeed
+#print axioms SingleResidueQuartic.Finite24.realAngularState_in_tube
+#print axioms SingleResidueQuartic.Finite24.realAngularEnergy_pos
+#print axioms SingleResidueQuartic.Finite24.realAngularPoint_energy
+#print axioms SingleResidueQuartic.Finite24.realAngularSpeed_pos
+#print axioms SingleResidueQuartic.Finite24.continuous_realAngularState
+#print axioms SingleResidueQuartic.Finite24.continuous_realAngularPoint
+#print axioms SingleResidueQuartic.Finite24.continuous_realAngularSpeed
+#print axioms SingleResidueQuartic.Finite24.realAngularState_equation
+#print axioms SingleResidueQuartic.Finite24.realAngularPoint_equation
+#print axioms SingleResidueQuartic.Finite24.exists_positivePhysicalTurn
+#print axioms SingleResidueQuartic.Finite24.physical_firstReturn_of_angularFlow
+#print axioms SingleResidueQuartic.Finite24.actual_fixed_energy_return
+#print axioms SingleResidueQuartic.Finite24.etaQ_positive
+#print axioms SingleResidueQuartic.Finite24.energyInput
+#print axioms SingleResidueQuartic.Finite24.energyInput_hReal
+#print axioms SingleResidueQuartic.Finite24.hReal_energyInput
+#print axioms SingleResidueQuartic.Finite24.hReal_strictMono
+#print axioms SingleResidueQuartic.Finite24.continuous_energyInput
+#print axioms SingleResidueQuartic.Finite24.fixedEnergyReturn
+#print axioms SingleResidueQuartic.Finite24.fixedEnergyReturn_hasDerivAt
+#print axioms SingleResidueQuartic.Finite24.fixedEnergyReturn_multiplier
+#print axioms SingleResidueQuartic.Finite24.actual_fixedReturn_unique
+
+-- Finite24Cycle
+#print axioms SingleResidueQuartic.exists_periodicExtension_of_within
+#print axioms SingleResidueQuartic.Finite24.fixed_angularReturn_bracket_contraction
+#print axioms SingleResidueQuartic.Finite24.fixedEnergyReturn_attracts_bracket
+#print axioms SingleResidueQuartic.Finite24.isolated_fixedPhysicalTurn
+#print axioms SingleResidueQuartic.Finite24.fixed24_isolated_attracting_cycle
+
+-- R10 inputs and key reused interfaces.
+#print axioms SingleResidueQuartic.Finite24.S_exact
+#print axioms SingleResidueQuartic.Finite24.T_exact
+#print axioms SingleResidueQuartic.Finite24.fixed_field_degree
+#print axioms SingleResidueQuartic.Finite24.fixed_field_rational
+#print axioms SingleResidueQuartic.Finite24.physical_tube_coefficient_bounds
+#print axioms SingleResidueQuartic.Finite24.angularVariation_fixed_eta
+#print axioms SingleResidueQuartic.Finite24.real_residue_derivative_bounds
+#print axioms SingleResidueQuartic.exists_periodicExtension
+#print axioms SingleResidueQuartic.Lower.positive_angle_lift_of_solution
+#print axioms SingleResidueQuartic.Lower.positive_angle_period_increment
+#print axioms SingleResidueQuartic.IsEnergyFirstReturn.actualEnergyReturn_eq

@@ -1,0 +1,127 @@
+import SingleResidueQuartic.LowerPolynomialOval
+import SingleResidueQuartic.UpperSignChanges
+
+-- All new public mathematical definitions, theorems and structure fields.
+-- Private helper proofs are included transitively in these closures.
+
+-- LowerPolynomialTrace
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.mk
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.polynomial
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.parameter_degree
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.coefficient_degree
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.input
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.input_eq_sum
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.input_degree
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.shiftedLift_input
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.lifted
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.lifted_degree
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.atParameter
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.atParameter_input
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.atParameter_lifted
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.atParameter_cleared
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.cleared
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.cleared_degree
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.cleared_one
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.cleared_eq_sum
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.eval_lifted
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.eval_cleared
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.analyticAt_eval_cleared
+
+-- LowerPolynomialOval
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.mk
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.A
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.B
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.atParameter
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.T
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.S
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.numerator
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.denominator
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.root
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.mark
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.residue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.pullback
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.physicalResidue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.Valid
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.degrees
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.clearedDegrees
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.valid_zero
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.root_analytic_persist
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_residue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_mark
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.eval_cleared
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.eval_atParameter
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.pullback_atParameter
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.pullback_eq
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.transverse_atParameter
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.transverse_formula
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.mk
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.valid
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.energy
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.coordinate
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.zero
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.transverse
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.residue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.genuine
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.regularCoordinate
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.numerator_ne_zero
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.order
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.center
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.analyticElsewhere
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.real_no_zero
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.unique
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.physicalOvalMark
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.coordinate_bounds
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.unique_physical
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_at_mark
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_eq
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_germ
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.physicalResidue_germ
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_referenceResidue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_physicalResidue
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.compact_transfer
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.mk
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.degrees
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.reference_analytic
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.physical
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.residue_uniform
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.derivative_uniform
+#print axioms SingleResidueQuartic.Lower.PolynomialOvalLift.transfer
+#print axioms SingleResidueQuartic.Lower.polynomial_moving_oval_transfer
+
+-- Literal sign-change clause.
+#print axioms SingleResidueQuartic.signChanging_subinterval_count_le_residue_degree_product
+
+-- Key reused interfaces (the parent main and finite-24 entries are not replayed).
+#print axioms SingleResidueQuartic.Lower.shiftedLift_add
+#print axioms SingleResidueQuartic.Lower.shiftedLift_C_mul
+#print axioms SingleResidueQuartic.Lower.shiftedLift_degree
+#print axioms SingleResidueQuartic.Lower.shiftedLift_degree_sharp
+#print axioms SingleResidueQuartic.Lower.shiftedLift_flatDegree
+#print axioms SingleResidueQuartic.Lower.eval_shiftedLift_div
+#print axioms SingleResidueQuartic.Lower.clearedRestriction_shiftedLift_one
+#print axioms SingleResidueQuartic.Lower.clearedRestriction_degree
+#print axioms SingleResidueQuartic.Lower.eval_clearedRestriction
+#print axioms SingleResidueQuartic.Lower.analyticAt_eval_clearedAffine
+#print axioms SingleResidueQuartic.Lower.diskRoot_analytic_persist
+#print axioms SingleResidueQuartic.Lower.analyticAt_polynomial_partial
+#print axioms SingleResidueQuartic.Lower.uniform_slice
+#print axioms SingleResidueQuartic.Lower.uniform_input_deriv
+#print axioms SingleResidueQuartic.Lower.derivative_fiberPoint
+#print axioms SingleResidueQuartic.Lower.hasDerivAt_evalPlane_curve
+#print axioms SingleResidueQuartic.Lower.fiberPoint_inverse
+#print axioms SingleResidueQuartic.Lower.transverse_of_cleared
+#print axioms SingleResidueQuartic.Lower.fiberPullback_lifted
+#print axioms SingleResidueQuartic.Lower.OvalLift.physical_mark
+#print axioms SingleResidueQuartic.Lower.OvalLift.physical_separation
+#print axioms SingleResidueQuartic.Lower.OvalLift.physicalOvalMark
+#print axioms SingleResidueQuartic.Lower.OvalLift.residue_zero_eq
+#print axioms SingleResidueQuartic.Lower.OvalLift.compact_transfer
+#print axioms SingleResidueQuartic.real_zeroOrder_sum_le_residue_degree_product
+#print axioms SingleResidueQuartic.sum_real_order_le_residue_degree_product
+#print axioms SingleResidueQuartic.residueDegreeBudget_eq_paper
+#print axioms PaperLib.AlgebraicGeometry.AffineSpace.card_le_prod_totalDegree_of_isIsolatedZero

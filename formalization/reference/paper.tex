@@ -1,0 +1,884 @@
+\documentclass[11pt,a4paper,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,graphicx}
+\usepackage[a4paper,textwidth=159mm,top=23mm,bottom=24mm]{geometry}
+\usepackage[expansion=false]{microtype}
+\usepackage[hidelinks]{hyperref}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=-1
+% Include the finite certificate in the PDF's attachment name tree.
+\immediate\pdfobj stream attr {/Type /EmbeddedFile} file {check.py}
+\edef\certificateStream{\the\pdflastobj}
+\immediate\pdfobj {<< /Type /Filespec /F (check.py) /UF (check.py)
+  /EF << /F \certificateStream\space 0 R >> >>}
+\edef\certificateFile{\the\pdflastobj}
+\pdfnames{/EmbeddedFiles << /Names [(check.py) \certificateFile\space 0 R] >>}
+\hypersetup{pdftitle={Quartic growth for first variations given by one moving residue},pdfauthor={}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\re}{\operatorname{Re}}
+\newcommand{\im}{\operatorname{Im}}
+\newcommand{\res}{\operatorname{res}}
+\numberwithin{equation}{section}
+\raggedbottom
+\title[First variations given by one moving residue]{Quartic growth for first variations\\ given by one moving residue}
+\date{}
+\begin{document}
+\begin{abstract}
+Consider the first-return variation \(M\) of an analytic family of planar
+polynomial fields on a compact regular energy interval \(I\) of an unperturbed
+period annulus. On an open interval containing \(I\), suppose \(M\not\equiv0\) is a positive analytic
+multiple of \(\re(\mu R(h))-c\), with fixed \(\mu\in\C\setminus\{0\},\ c\in\R\).
+Here \(R(h)\ne0\) is the residue on \(H=h\) of a fixed rational one-form at
+an analytically varying transverse denominator zero. Total degrees in \(X,Y\)
+are at most \(D\) for the field, numerator coefficients and denominator, and
+\(D+1\) for the polynomial first integral \(H\). We prove that the supremum
+of the zero count of \(M\) on \(I\), with multiplicity, has order \(D^4\).
+Distinct first-return fixed points have the same order after taking the
+limsup as the perturbation decreases to zero in each family, then the
+supremum. We count complex intersections for the upper bound. For the lower
+bound we lift a shifted numerator and denominator so that each oval encloses
+one pole with an oscillating residue.
+\end{abstract}
+\maketitle
+
+\section{An exact first variation}
+
+The Hilbert number \(\mathcal H(D)\) counts isolated periodic orbits of
+real planar polynomial fields of degree at most \(D\), taking the supremum
+over fields and allowing any arrangement. Li, Chan and Chung corrected Christopher
+and Lloyd's replication count \cite[Theorem~3.4]{CL}. Their lower bound
+has order \(D^2\log D\) at \(D=2^k-1\), hence for all large \(D\) by
+monotonicity \cite[§3, Proposition~5]{LCC}. Itenberg and Shustin obtained
+this order by gluing polynomial fields \cite[Theorem~2.1]{IS}. Qin and
+Sun's preprint gives a lower bound of order \(D^2(\log D)^2\) from one perturbation on a
+grid of period annuli \cite[Corollary~1.2]{QS}.
+
+For a single nest, Otrokov obtained quadratically many cycles
+near a single focus \cite[§3, Theorem~4]{Otr}. For a real ultra-Morse
+Hamiltonian of degree \(D+1\ge3\), Ilyashenko showed how to prescribe
+\(D(D+1)/2-1\) regular ovals of one family and produce a cycle arbitrarily
+near each by a perturbation of degree at most \(D\) \cite[Corollary~7.1]{Ily}.
+For odd \(D\ge3\), De Maesschalck and Torregrosa obtained at least
+\((D-1)^2/2\) isolated periodic orbits around the only equilibrium
+by slowing the motion along circles near an algebraic curve
+\cite[Theorem~1 and (3)]{DMT}. Preprints by Lundberg, by Lu, Ni and Wu,
+and by Lu give quartic lower bounds for a single hyperbolic nest
+\cite{Lundberg,LNW,LuEdge}.
+
+On a period annulus the first variation of the return map is a function
+of the energy. For a polynomial Hamiltonian of degree at most \(D+1\)
+and a polynomial one-form of degree at most \(D\), Binyamini, Novikov and
+Yakovenko bound the total vanishing order of the integrals over nonsingular
+real ovals by a double exponential in \(D\) \cite[§1.2, Theorem~2]{BNY}.
+For \(H=y^2/2+x^{D+1}/(D+1)\), odd \(D\), and perturbations \((0,yQ)\)
+with \(\deg Q\le D-1\), Li, Li, Llibre and Zhang give the exact maximum
+\((D+1)(D+3)/8-1\) of zeros with multiplicity. They realize that many
+cycle families from arbitrarily prescribed periodic orbits of the annulus
+\cite[p.~444, Theorem]{LLLZ}.
+
+For the circular flow \(\dot z=\ii zV\) with \(V=\prod_j|z-a_j|^2\),
+the first-variation integral of a polynomial perturbation has weight \(1/V\).
+For distinct nonzero \(a_j\) on a line through the origin,
+Gasull, Prohens and Torregrosa compute the first variation on the innermost
+annulus by the Poisson kernel \cite{GPT}. For speed zeros at
+distinct radii, P\'erez-Gonz\'alez and Torregrosa obtain a rational function of
+the squared radius on each regular annulus \cite[Theorem~1 and (4)--(6)]{PGT}.
+Suppose now that the first variation is determined by a residue at a point
+moving along an algebraic branch with the energy. How often can the real
+part of the residue cross a fixed level as the degree grows?
+
+We measure physical degree by total degree in the plane coordinates \(X,Y\).
+
+\begin{definition}\label{def:class}
+Fix \(D\ge1\). Take a real analytic one-parameter family \(X_\epsilon\) of
+real polynomial fields of total degree at most \(D\). Let \(H\) be a real
+polynomial first integral of \(X_0\), of degree \(k\le D+1\). Fix a
+connected period annulus on which \(X_0\ne0\), foliated by regular
+ovals of \(H\). Use energy \(h=H\) on a real analytic transverse section
+meeting each oval once. Write \(\Pi_\epsilon\) for its first return and
+\[
+ M(h)=\left.\partial_\epsilon(\Pi_\epsilon(h)-h)\right|_{\epsilon=0}.
+\]
+Fix a compact interval \(I\) of positive length in the interior of this energy range. An
+\emph{exact one-residue representation} on \(I\) consists of fixed complex
+polynomials \(P,Q,S\) of physical total degrees at most \(D\),
+\(p=\deg S\ge1\), and one analytic marking \(z(h)\in\C^2\) on a connected
+open interval containing \(I\), such that
+\begin{gather}
+ S(z(h))=0,\qquad H(z(h))=h,\qquad
+ V(z(h))\ne0,\quad V=S_XH_Y-S_YH_X, \label{eq:mark}\\
+ M(h)=u(h)\left(\re\left(\mu\,\res_{z(h)}
+       \left.\frac{P\,\dd X+Q\,\dd Y}{S}\right|_{H=h}\right)-c\right).
+ \label{eq:exact}
+\end{gather}
+On that same open interval \(\mu\in\C\setminus\{0\}\) and \(c\in\R\)
+are constant, \(u\) is positive real analytic, and \(M\) is not identically
+zero. By \eqref{eq:mark}, \(S|_{H=h}\) has a simple zero at the marking.
+The differential has at most a simple pole there, removable when its residue
+\(R(h)\) vanishes. Call the representation \emph{genuine} if \(R(h)\ne0\)
+throughout the open interval. The zeros of \(M\) satisfy \(\re(\mu R(h))=c\).
+\end{definition}
+
+In \eqref{eq:exact} the positive factor \(u\) preserves signs and orders of vanishing.
+In §5 integration around the sole enclosed pole gives \(M=2\pi\re(\mu R)\) on each oval.
+Let \(Z(D)\) be the supremum of the number of zeros of \(M\) in \(I\),
+with multiplicities, over genuine representations in Definition~\ref{def:class}. Let \(C(D)\) be
+the supremum over the same data of
+\(\limsup_{\epsilon\downarrow0}\#\{h\in I:\Pi_\epsilon(h)=h\}\),
+counting distinct fixed points.
+
+\begin{theorem}\label{th:main}
+For absolute \(c_0>0\) and all sufficiently large integers \(D\),
+\[
+ c_0D^4\ \le\ C(D)\ \le\ Z(D)\ \le\ 4D^3(D+1).
+\]
+The lower bound is attained in order by simple zeros on one interval.
+There the entire physical first variation is the imaginary part of a contour
+integral with exactly one enclosed simple pole, with \(u=2\pi\) and
+\(c=0\) in \eqref{eq:exact}. One polynomial family with rational
+coefficients, of exact degree \(D\) for \(\epsilon\ne0\), yields all the
+corresponding nested hyperbolic cycles for every sufficiently small
+positive \(\epsilon\). The same bounds hold if removable marked points
+are allowed in the two suprema.
+\end{theorem}
+
+For the upper bound we pair the mark with its conjugate at the same energy.
+For a real marking the pair lies on the diagonal, where the plane-curve bound
+is quadratic. Evaluating the numerator one-form and \(\dd S\) on the fiber
+tangent gives a quotient of polynomials. A zero of \(M\) then has its
+order as intersection multiplicity with a level hypersurface. Gavrilov and
+Movasati bound the zeros of \(g(w_1)-g(w_2)\) on inverse branches
+\(f(w_1)=f(w_2)=h\) by intersecting the two divided-difference curves
+\cite[Theorem~1]{GM}. The formal difference of the points is a simple
+zero-cycle. In its deformation problem Bravo et al. count zeros
+of the first coefficient in the perturbation parameter and zeros of the full
+displacement \cite[§1.1]{BMNP}. Here the points lie on plane energy curves
+and the displacement is that of the first return.
+
+In Lundberg's circular example the Poisson integral before regularization
+is a positive multiple of \(\re(a(h)^{4m})\) with \(4m^2\) simple zeros on \(1<h<3\)
+\cite[Example~2, (5)]{Lundberg}. In Cauchy form we write \(a(h)^{4m}\) as the residue of
+\(z^{4m}\dd z/(z-a(H))\) at \(z=a(h)\) on \(H=h\), \(z=X+\ii Y\).
+Lundberg's quartic model mean equals \(\re[(e^{\ii\pi/4}(1-a))^{2m^2}]\)
+at the sole unit-disk root \(a\) of \(F_0(z)+hF_1(z)\). Each of \(m^2\)
+traversals of \([-\pi/4,\pi/4]\) by \(\arg(1-a)\) spans \(m^2\) cosine
+half-periods. Transport to sheared ovals preserves the normalized mean.
+Polynomial approximation and positive regularization preserve endpoint
+signs. For \(m\ge2\) a small regular-value shift gives simple zeros and at
+least \(m^4\) simultaneous nested hyperbolic cycles about the only equilibrium
+in degree at most \(12m\)
+\cite[Theorem~1, Lemma~5 and §3]{Lundberg}.
+
+Lu, Ni and Wu prescribe independent boundary values on a sheared rectangle's
+curved sides. Their auxiliary contour can enclose a conjugate pair and a real root.
+They obtain at least \(D^4/8{,}128{,}512+O(D^3)\) nested hyperbolic cycles
+from regular ovals in exact degree \(D\ge78\)
+\cite[Theorem~1.1, Lemmas~2.1, 3.1 and §4]{LNW}.
+In Lu's lens different poles dominate the auxiliary sum on different
+parameter intervals. The arc approximates the truncated integral. The
+oppositely oriented chord compensates for the common polynomial from truncation
+to \(C^1\) accuracy. The nest bound is \(0.0067108967\ldots\,D^4+O(D^3)\)
+in exact degree \(D\ge12\). Each cycle surrounds the same single equilibrium.
+Globally positive speed gives exactly two further equilibria, both exterior
+saddles \cite[Theorem~1.1 and §§2, 4]{LuEdge}. In our family the
+first variation satisfies \eqref{eq:exact} on every final oval, as required
+for the upper bound.
+
+In our construction one branch makes order \(D^2\) angular excursions,
+and a power of order \(D^2\) supplies as many crossings per excursion.
+In \(Z=X+\ii(Y-X^b)\) the real ovals of \(H=|Z|^2\) are circles.
+On \(|Z|=1\) we multiply numerator \(A\) and denominator \(B\) of
+\(A\,\dd Z/B\) by \(Z^{-m}\), preserving their quotient.
+For \(b=\lfloor D/14\rfloor,\ m=b^2\), the lifted polynomials have degree
+\(O(b)\) in \(X,Y\) after energy substitution. Adjoining \(Z=0,\infty\)
+to each nearby affine fiber \(\C^*\) gives a sphere. The differential is
+holomorphic at the disk center \(0\), and its sole enclosed pole gives \(M\).
+The nest gives a lower bound for \(\mathcal H(D)\). For \(Z(D),C(D)\) the
+exponent is sharp and the optimal coefficient remains open.
+
+Section~2 counts zeros on the curve of marked pairs. Section~5 combines the
+lift of §3 with the inverse branch of §4. Section~6 certifies a cycle at degree
+24. Section~7 examines the zeros and poles after adding a positive constant to the speed.
+
+\section{Zeros of the first variation and fixed points of the return map}
+
+We first count the zeros of \(M\) with multiplicity, then use those
+multiplicities to bound nearby fixed points. Replacing \((P,Q)\) by
+\((\mu P,\mu Q)\) preserves their degrees. With this normalization the
+residue at \(z(h)\) in \eqref{eq:mark} is \(U/V\), where \(U=PH_Y-QH_X\).
+Indeed, applying the numerator and \(\dd S\) to the fiber tangent
+\((H_Y,-H_X)\) gives \(U\) and \(V\). With \(d_0=\max(\deg P,\deg Q)\),
+both have degree at most \(r=\max(d_0+k-1,p+k-2)\).
+Throughout, \(F^\#\) denotes conjugation of polynomial coefficients.
+
+\begin{proposition}\label{pr:count}
+With the data of Definition~\ref{def:class} and \(r\) as above,
+the isolated real zeros of \(M\) on the interval of representation have
+total order at most \(2p^2kr\), in particular on \(I\).
+The same bound holds for the number of subintervals of \(I\) with
+pairwise disjoint interiors on whose endpoints \(M\) has strictly opposite signs.
+\end{proposition}
+\begin{proof}
+In independent complex planes with coordinates \(z,z'\), consider the intersection
+\begin{align}
+ &S(z)=0,\qquad S^\#(z')=0,\qquad H(z)-H(z')=0,\nonumber\\
+ &L(z,z'):=U(z)V^\#(z')+V(z)U^\#(z')-2cV(z)V^\#(z')=0 .\label{eq:level}
+\end{align}
+At \((z(h),\overline{z(h)})\), \((S,H)\) and \((S^\#,H)\) are local
+coordinate systems in their respective planes. The first three equations
+therefore cut out a smooth complex curve in \(\C^4\), parametrized by the
+common complex energy \(h\), with \(z'=\overline{z(\bar h)}\).
+On this germ \(L(z,z')\) equals the holomorphic extension of
+\(M/u\) times the nonvanishing factor \(2VV^\#\). Hence the local
+intersection multiplicity equals the order of the zero in \(h\).
+
+In \(\mathbb P^4\) the homogenizations of the first two equations
+involve disjoint pairs of variables apart from the common homogenizing
+variable \(W\). Any common factor would depend only on \(W\), and neither
+polynomial is divisible by \(W\). Their intersection is therefore a surface
+of degree \(p^2\), counted with multiplicities. At a marked pair the
+Jacobian of the first two equations has rank two, and that of the first
+three has rank three. Thus the surface and curve are smooth
+of multiplicity one there. Surface components contained in the third
+hypersurface miss every marked pair. Cutting the remaining components gives
+curves of total degree at most \(p^2k\). At a counted point \(L(z,z')\)
+has an isolated zero on the unique curve germ.
+Discard components contained in \(L=0\). Since \(\deg L\le 2r\), each
+remaining degree-\(d\) projective curve meets the homogenized hypersurface
+\(L=0\) in degree at most \(2rd\), including multiplicities and points at
+infinity \cite[§8.4, Proposition~8.4, p.~145, formula~(2)]{Fulton}. Distinct energies give
+distinct marked pairs since \(H(z(h))=h\). The intermediate value theorem gives a zero
+in the interior of each sign-changing subinterval.
+\end{proof}
+
+For a real marking set \(z'=z\) in \eqref{eq:level}. The polynomial
+\(L(z,z)=UV^\#+VU^\#-2cVV^\#\) has degree at most \(2r\).
+At the mark \(V(z(h))\ne0\), so \(H\) is a local coordinate on \(S=0\).
+Discarding components contained in \(L(z,z)=0\) bounds the total multiplicity by \(2pr\).
+
+To pass from \(Z(D)\) to actual fixed points, fix the family and \(I\).
+The displacement \(\Delta(h,\epsilon)=\Pi_\epsilon(h)-h\)
+is real analytic near \(I\times\{0\}\) by analytic flow dependence and
+transversality. Local return maps agree on real overlaps by uniqueness
+of the flow, so their holomorphic germs agree there as well.
+Since \(\Delta(h,0)=0\), \(\Delta/\epsilon\) extends at \(\epsilon=0\)
+with value \(M\). Choose disjoint small complex disks about all real
+zeros on \(I\), including endpoint zeros, inside holomorphic charts
+on which the extended quotient converges uniformly to \(M\). Each disk
+contains just its central zero of \(M\) and has zero-free boundary.
+Rouch\'e's theorem bounds the number of perturbed zeros there by its
+multiplicity. On the remaining real compact set the minimum of \(|M|\)
+is positive. The resulting bound holds for \(0<\epsilon<\epsilon_0\) with
+\(\epsilon_0\) depending on the family and interval. Thus \(C(D)\le Z(D)\).
+Since \(r\le2D\), Proposition~\ref{pr:count} gives
+the upper bound in Theorem~\ref{th:main} even when \(R(h)=0\), since
+\(2VV^\#\ne0\) at the mark. Real \(C^1\) convergence alone allows extra
+zeros near a multiple zero. For instance \(x^2+j^{-3}\sin(j^2x)\to x^2\) in
+real \(C^1[-1,1]\), yet on \(|x|<j^{-3/2}/2\) the alternating extrema
+of the sine give arbitrarily many strict sign changes.
+
+\section{Keeping one enclosed pole on the moving ovals}
+
+For the lower bound we lift unit-circle traces while keeping one pole
+inside each nearby oval. For an integer \(b\ge2\) put
+\(v=Y-X^b,\ H=X^2+v^2,\ Z=X+\ii v\). On \(H=h>0\) the real oval is
+\(|Z|=\sqrt h\), and \(Z\in\C^*\) parametrizes the complex fiber by
+\[
+ X=(Z+h/Z)/2,\qquad v=(Z-h/Z)/(2\ii).
+\]
+The completed fiber is \(\mathbb P^1_Z\). Both \(Z=0\) and \(Z=\infty\)
+are points at infinity of the affine fiber. We count poles in
+\(|Z|\le\sqrt h\), including its center. A denominator zero canceled at
+the center on \(H=1\) can move into the affine fiber on a nearby level.
+The \emph{flat degree} of \(L\) is \(\deg_{X,v} L(X,X^b+v)\), holding
+any auxiliary parameter \(t\) fixed. It bounds the absolute values of the
+Laurent exponents on the fiber. We choose \(L\) linearly so that
+\(L|_{H=1}=\sum_{j=-m}^m c_j(t)Z^j\) for the given Laurent polynomial.
+Both physical bounds below concern \(\deg_{X,Y} L\).
+
+\begin{lemma}\label{le:lift}
+Every Laurent polynomial supported in \([-m,m]\) on \(|Z|=1\) has a
+representative \(L(X,Y)\) of degree at most \(3b+\lfloor m/b\rfloor\)
+such that \(L(X,X^b+v)\) has total degree at most \(m\) in \(X,v\).
+The lift is linear and preserves polynomial dependence on the parameter
+\(t\). For \(m\ge1\) its physical degree is at most
+\(2b-2+\max\{\lfloor m/b\rfloor,\, b+\lfloor(m-1)/b\rfloor\}\).
+\end{lemma}
+\begin{proof}
+Write the given trace as \(\sum_{j=-m}^m c_j Z^j\).
+Using \(Z^{-1}=X-\ii v\) and \(v^2=1-X^2\) on \(H=1\) gives
+\(f(X)+vg(X)\) with degrees at most \(m,m-1\). For each
+\(X^j\) in these two polynomials reduce the \(X\)-exponent using
+\[
+ X^{2b}=2YX^b-Y^2-X^2+1\qquad(H=1).
+\]
+The substitution decreases the \(X\)-exponent and never increases
+the weight \(i+bq\) of \(X^iY^q\). Every resulting monomial satisfies
+\(i<2b,\ i+bq\le j\). Its physical degree is bounded by
+\[
+ i+q=\lfloor(i+bq)/b\rfloor+i-\lfloor i/b\rfloor
+       \le\lfloor j/b\rfloor+2b-2 .
+\]
+Substituting \(Y=X^b+v\) gives flat degree at most \(j\) on the entire plane.
+Multiplying the lifted \(g\) by \(v=Y-X^b\) adds \(b\) to its physical
+degree bound and one to its flat degree bound.
+\end{proof}
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{build/lift.pdf}
+\caption{Sheared ovals, the circle coordinate and the Laurent supports before and after shifting and clearing.}
+\label{fig:lift}
+\end{figure}
+
+In Figure~\ref{fig:lift} the section \(Y=X^2,\ X>0\) maps to the positive
+ray. The open point marks the puncture and the diamond illustrates an
+interior pole at \(Z=\ii/2\). For an example of an extra pole after lifting,
+take \(b=2\) and the differential \(A\,\dd Z/B\) with \(A=1\) and
+\(B(Z)=(Z-\tfrac12)(Z-\tfrac32)(Z+2)=Z^3-\tfrac{13}{4}Z+\tfrac32\).
+The lift just constructed represents \(Z^3\) by
+\(4X^3-3X+\ii v(4X^2-1)\). On \(H=h\) this equals
+\(Z^3+(h-1)(2Z+h/Z)\). Multiplying the unshifted denominator by \(Z\) gives
+\[
+ ZB(Z)+(h-1)(2Z^2+h).
+\]
+At \(h=1\) its zero at \(0\) is simple and cancels the cleared numerator
+\(Z\). For \(h\ne1\) close to one that zero moves off \(0\), producing
+a second pole inside \(|Z|=\sqrt h\) alongside the continuation of
+\(1/2\). For an unshifted input of degree \(2m\) the flat-degree
+estimate alone guarantees support in \([-2m,2m]\). Write
+\(Z=\sqrt h\,\zeta\), so the oval is \(|\zeta|=1\). Clearing by
+\(\zeta^{2m}\) inserts a zero at \(\zeta=0\) on the
+reference fiber. Multiplying both inputs by
+\(Z^{-m}\) first places them in \([-m,m]\) (Figure~\ref{fig:lift}).
+Clearing by \(\zeta^m\) then restores the original denominator, with
+its nonzero constant term. In the next proposition the marked root is the
+unique zero of \(B(\,\cdot\,,t)\) in the open unit disk. After lifting we
+need \(S\ne0\) on the real oval and \(V\ne0\) at the enclosed pole.
+
+\begin{proposition}\label{pr:transfer}
+Let \(A(Z,t),B(Z,t)\) be polynomials of \(Z\)-degree at most \(2m\)
+and \(t\)-degree at most \(e\). For each \(t\) in a compact interval
+\(J\), suppose the only zero of \(B(\,\cdot\,,t)\) in \(|Z|<1\) is simple,
+\(B\) has no boundary zero, \(B(0,t)\ne0\), and \(A\) is nonzero at
+the marked root. For every
+sufficiently small \(\eta>0\) there are physical polynomials \(T,S\)
+of degrees at most
+\[
+ d=3b+\lfloor m/b\rfloor+2be ,
+\]
+such that on \(h=1+\eta t,\ t\in J\), the physical differential
+\(T\,\dd Z/S\) has exactly
+one simple pole inside the oval in the \(Z\)-sphere. Its residue tends
+in \(C^1(J)\) to that of \(A\,\dd Z/B\) as \(\eta\downarrow0\).
+The coefficients of \(T,S\) depend on \(\eta\).
+\end{proposition}
+\begin{proof}
+We lift both shifted traces \(Z^{-m}A,Z^{-m}B\) by Lemma~\ref{le:lift},
+keeping \(t\) independent. Substituting \(t=(H-1)/\eta\) adds at most
+\(2be\) to the degree. On each fiber we set \(Z=\sqrt h\,\zeta\) and use
+\[
+ X=\tfrac{\sqrt h}{2}(\zeta+\zeta^{-1}),\qquad
+ v=\tfrac{\sqrt h}{2\ii}(\zeta-\zeta^{-1}).
+\]
+By the flat degree bound the cleared restrictions
+\begin{equation}\label{eq:cleared}
+ A_\eta=\zeta^m T|_{H=1+\eta t},\qquad B_\eta=\zeta^m S|_{H=1+\eta t}
+\end{equation}
+are polynomials in \(\zeta\) of degree at most \(2m\). On this fiber
+\((H-1)/\eta=t\) for \(\eta>0\), leaving coefficients polynomial in
+\(t,\sqrt{1+\eta t}\) and thus analytic near \(J\times\{0\}\).
+At \(\eta=0\) they are exactly \(A,B\). Since
+\(\min_{t\in J,\,|\zeta|=1}|B(\zeta,t)|>0\), by uniform convergence and Rouch\'e's theorem \(B_\eta\) has one simple zero inside the circle for each
+\(t\in J\). Also \(B_\eta(0,t)\ne0\) by compactness, so the form extends
+holomorphically at the puncture. By the implicit function theorem the unique
+interior root \(\zeta_\eta\) varies analytically near \(J\times\{0\}\), and
+\(A_\eta\) stays nonzero at this root. For each such \(\eta>0\),
+\[
+ \res_{Z=\sqrt h\,\zeta_\eta}\frac{T\,\dd Z}{S}
+ =\sqrt h\,\frac{A_\eta(\zeta_\eta,t)}{\partial_\zeta B_\eta(\zeta_\eta,t)} .
+\]
+At \(\eta=0\) the quotient is the residue of \(A\,\dd Z/B\), with
+\(C^1(J)\) convergence by analyticity. In physical coordinates
+\((H_Y\partial_X-H_X\partial_Y)Z=-2\ii Z\).
+It follows that \(V=-2\ii\zeta\,\partial_\zeta S
+=-2\ii\zeta^{1-m}\partial_\zeta B_\eta\ne0\) at the marked root.
+\end{proof}
+
+\section{Oscillation of one inverse branch}
+
+For Proposition~\ref{pr:transfer} we seek a pencil \(\mathcal P(w,t)\)
+with a single simple root \(a(t)\) inside \(|w-2\ii|=R\), where
+\(0<R<2\) is rational and \(\mathcal P(2\ii,t)\ne0\).
+The residue of \(w^N\mathcal P_w\,\dd w/\mathcal P\) is then \(a(t)^N\).
+We seek many simple zeros of \(\re(\mu a(t)^N)\) for one fixed \(\mu\ne0\).
+
+\begin{lemma}\label{le:core}
+For each \(n\ge2\) there is an affine polynomial pencil
+\(\mathcal P(w,t)\) of \(w\)-degree \(\ell=2n\), with rational
+coefficients, and a compact connected interval \(J\) with a simple root
+branch \(a(t)\) in the upper half-plane. One circle encloses it and excludes
+every other root on \(J\). For each \(N\ge1\), one \(\mu\in\mathbb Q(\ii)
+\setminus\{0\}\) gives at least
+\[
+ (n-1)\max\{0,\lfloor N/(64\pi)\rfloor-1\}
+ \label{eq:number}\tag{4.1}
+\]
+distinct simple interior zeros of \(\re(\mu a(t)^N)\).
+\end{lemma}
+\begin{proof}
+Take \(r_j=16^{j-n}\), \(\alpha_j=(-1)^j/32\), for \(1\le j\le n\),
+and set
+\[
+ g(w)=\sum_j\left(\frac{(1+\alpha_j)r_j}{w-r_j}
+                 -\frac{(1-\alpha_j)r_j}{w+r_j}\right).
+\]
+For real \(s\), the poles separate real roots of \(g(w)=s\). To construct the upper
+branch we first seek a point at each height with \(g(w)\) real, then use its
+level \(s\) as parameter. Near \(y=r_j\) the \(j\)-th pair dominates \(\im g\) on the
+imaginary axis, with alternating asymmetry (Figure~\ref{fig:branch}).
+
+\begin{figure}[ht]
+\centering\includegraphics[width=\linewidth]{build/branch.pdf}
+\caption{The enclosing circles for \(n=2\) (full arc and detail) and the alternating offsets \(\re a/\im a\) at heights \(r_j\) for \(n=4\).}
+\label{fig:branch}
+\end{figure}
+
+Every gap between consecutive positive poles, and every gap between
+consecutive negative poles, contains a solution of \(g(w)=s\) for
+every real \(s\), by the signs at its ends. These give \(2n-2\)
+distinct real roots. To find the other pair, put \(w=y(u+\ii)\),
+\(r_1\le y\le1\). For each \(j\) write \(v_j=r_j/y,\ B_j=1+v_j^2,\)
+\(w_j=v_j/B_j\). The \(j\)-th pair in \(g\) combines to
+\(2v_j(v_j+\alpha_j(u+\ii))/((u+\ii)^2-v_j^2)\).
+The squared modulus of its denominator is \(B_j^2(1+e_j)\), giving
+\[
+ F(u,y)=-\tfrac12\im g(y(u+\ii))=
+ \sum_j\frac{2u w_j^2+\alpha_j w_j(1+u^2/B_j)}{1+e_j},
+ \qquad e_j=\frac{2(1-v_j^2)u^2+u^4}{B_j^2}.
+\]
+For a unique zero with \(|u|<1/8\) at each height it suffices to prove
+\(F_u>0\) in the strip and \(F(-1/8,y)<0<F(1/8,y)\). On \(|u|\le1/8\), use \(|1-v_j^2|\le B_j\) to obtain
+\(|e_j|\le2u^2+u^4<1/16\) and
+\(|\partial_u e_j|\le4|u|+4|u|^3<9/16\).
+Differentiating the two factors in the summand gives
+\[
+ \frac34<\partial_u\frac{u}{1+e_j}
+ =\frac{1+e_j-u\partial_u e_j}{(1+e_j)^2}<\frac32,\qquad
+ \left|\partial_u\frac{1+u^2/B_j}{1+e_j}\right|
+ \le \frac14\frac{16}{15}+\frac{65}{64}\frac9{16}
+       \left(\frac{16}{15}\right)^2<1 .
+\]
+
+The \(\alpha_j\)-terms in \(F_u\) contribute at most \(\sum w_j/32\)
+in absolute value. To compare this with the positive contribution
+\(>(3/2)\sum w_j^2\), we show \(\sum w_j<5\sum w_j^2\).
+Between adjacent radii put \(\sigma=r_j/y,\ d=y/r_{j+1}\), so \(\sigma d=1/16\).
+The two adjacent weights sum to
+\[
+ W=\frac{(\sigma+d)(1+\sigma d)}{(1-\sigma d)^2+(\sigma+d)^2}\ \ge\ 8/17 .
+\]
+The minimum on \(1/2\le \sigma+d\le17/16\) occurs at an endpoint.
+Since \(v/(1+v^2)\le\min(v,1/v)\), the tails are bounded by
+\((\sigma+d)\sum_{k\ge1}16^{-k}=(\sigma+d)/15\).
+Since \(\sigma,d\le1\), we have \(\sigma+d\le2W\), and
+\(w_j^2+w_{j+1}^2\ge W^2/2\). Hence
+\(\sum_k w_k\le17W/15<5W^2/2\le5\sum_k w_k^2\).
+The derivative bounds now give
+\[
+ (3/2-5/32)\sum w_j^2 < F_u < (3+5/32)\sum w_j^2 .
+\]
+At \(u=\pm1/8\), the terms \(2u w_j^2/(1+e_j)\) have the same sign.
+Their sum has magnitude at least \((1/4)(16/17)\sum w_j^2\), whereas the
+\(\alpha_j\)-terms contribute at most \((5/32)(65/64)(16/15)\sum w_j^2\),
+which is strictly smaller.
+There is a unique analytic root \(u(y)\) in the strip. At \(y=r_j\)
+the central weight is \(1/2\), the others sum to at most \(2/15\),
+and the squares sum to at most \(1/4+2/255\). Thus \(F(0,r_j)\)
+has sign \(\alpha_j\) and absolute value \(>1/96\). Since \(0<F_u<1\)
+at this height, \(u(r_j)\) has the opposite sign and \(|u(r_j)|>1/96\).
+
+Along this graph \(s(y)=g(y(u(y)+\ii))\) is real and strictly increasing.
+Write \(g=G_1+\ii G_2\), \(x(y)=yu(y)\). Since
+\((G_2)_x=-2F_u/y<0\), differentiating \(G_2(x(y),y)=0\) gives
+\(x'=-(G_2)_y/(G_2)_x\). The Cauchy--Riemann equations now give
+\[
+ s'=(G_1)_x x'+(G_1)_y
+    =-\big((G_2)_y^2+(G_2)_x^2\big)/(G_2)_x>0 .
+\]
+Put \(D_g=\prod_j(w^2-r_j^2)\). The \(2n-2\) distinct gap roots and
+the conjugate pair exhaust the degree of \(D_g(g-s)\), which is at most \(2n\).
+They are therefore simple. At \(s=0\) the numerator \(D_g g\) would have
+these \(2n\) roots despite having degree at most \(2n-1\).
+Thus \(t=-1/s(y)\) is a regular increasing coordinate with compact image \(J\).
+The pencil \(\mathcal P(w,t)=-D_g(w)-tD_g(w)g(w)\) has leading coefficient
+\(-1\) in \(w\) and no fixed root since the pole residues are nonzero. For the upper root
+\(|a-2\ii|^2=4-4y+(1+u^2)y^2<4\). Since \(y\le1\) and all other roots
+are real or in the lower half-plane, \(\mathcal P(2\ii,t)\ne0\) on \(J\).
+This center will correspond to \(Z=0\) in the circle coordinate.
+Choose rational \(R\) strictly between \(\max_J|a-2\ii|\) and \(2\).
+The circle of center \(2\ii\) and radius \(R\) separates the marked
+root from all real roots and its lower conjugate. For \(n=2\),
+Figure~\ref{fig:branch} shows the full arc inside the solid circle
+(\(R=63/32\)) and the part near \(w=\ii/4\) inside the dashed circle
+(\(R=15/8\)) used in §\ref{sec:finite}. Crosses mark the poles of \(g\),
+open circles the real roots at \(t=1/2\).
+
+At the sample points \(t_j=-1/s(r_j)\) the alternating offsets \(u(r_j)\) give
+\(|\theta(t_{j+1})-\theta(t_j)|>2\arctan(1/96)>1/64\), where
+\(\theta(t)=\arg a(t)\in(0,\pi)\). This argument is analytic
+past the compact endpoints. Its derivative has finitely many zeros
+on \(J\) since \(\theta\) is nonconstant. Choose \(\mu\in\mathbb Q(\ii)\setminus\{0\}\)
+so that \(N\theta(t)+\arg\mu\notin\pi(\mathbb Z+\tfrac12)\) at the sample
+points and critical points. Only finitely many directions are excluded. On
+each \((t_j,t_{j+1})\) the range of \(N\theta+\arg\mu\) thus contains at least
+\(\max\{0,\lfloor N/(64\pi)\rfloor-1\}\) distinct levels of the form
+\((k+1/2)\pi\). Each yields a simple zero of \(\re(\mu a^N)\), since
+\(\theta'\ne0\) at the crossing and \(a\ne0\).
+\end{proof}
+
+We now bound the total order of isolated zeros of \(\re q-c\) on a regular
+inverse arc of \(f=-1/g\), with \(q(w)=\mu w^N\).
+The equations \(f(w)=f^\#(w')\) and
+\(q(w)+q^\#(w')=2c\) have bidegrees \((2n,2n)\) and \((N,N)\) in
+\(\mathbb P^1\times\mathbb P^1\). On the arc \(t=f(w)\) is a local coordinate
+on the first curve. At finite \(q\), each zero has its order as intersection
+multiplicity with the second curve. Discarding common components bounds the count by
+\(2\deg f\deg q=4nN\), matching the order of \eqref{eq:number} for large
+\(N\). M\"obius maps take \(\im f=0\) and \(\re q=c\) to unit circles. For two nonconstant rational functions
+of degrees \(d_1,d_2\), Orevkov and Pakovich give the sharp bound \(2d_1d_2\)
+on distinct common points of their full unit-modulus sets when the intersection
+is finite \cite[Theorem~1.1]{OP}.
+
+For an input-dependent evaluation \(q(w)=(A/B)(w,f(w))\), suppose
+\(\deg f=\ell\), \(A,B\) have bidegree at most \((s,e)\), and
+\(B(w,f(w))\not\equiv0\). Clearing the denominator of \(f\) to power \(e\)
+gives \(\deg q\le s+\ell e\), hence the bound \(2\ell(s+\ell e)\) on the
+total order of isolated zeros along the regular arc.
+
+\section{Physical degree and simultaneous cycles}
+
+To realize the zeros as cycles, take the pencil \(\mathcal P=-D_g-tD_g g\)
+and separating circle constructed in Lemma~\ref{le:core}, with
+\(\max_J|a-2\ii|<R<2\) and \(R\) rational. In Proposition~\ref{pr:transfer} set \(w=2\ii+RZ\) and take
+\[
+ B=\mathcal P(w,t),\qquad A=R w^N\mathcal P_w(w,t).
+\]
+Thus \(B(0,t)=\mathcal P(2\ii,t)\ne0\). At the enclosed root
+\(Z=(a(t)-2\ii)/R\) we have \(B_Z=R\mathcal P_w\), so the limiting residue is
+\(A/B_Z=a(t)^N\ne0\). For \(D\ge28\) choose
+\[
+ b=\lfloor D/14\rfloor,\quad n=\lfloor b^2/2\rfloor,\quad
+ N=m=b^2,\quad e=1.
+\]
+Both \(Z\)-degrees are at most \(2m\), since \(\ell=2n\le b^2\)
+and \(N+\ell-1<2m\).
+Simplicity, strict separation and compactness preserve the root conditions
+on a compact \(\widetilde J\) with \(J\subset\operatorname{int}\widetilde J\).
+Proposition~\ref{pr:transfer} on \(\widetilde J\) gives \(\deg T,\deg S\le3b+\lfloor m/b\rfloor+2be=6b\).
+For small \(\eta>0\), \(B_\eta=\zeta^mS\) in \eqref{eq:cleared} is nonzero
+on \(|\zeta|=1\). Its unique interior zero \(\zeta_\eta\ne0\) is simple and
+\(A_\eta(\zeta_\eta,t)\ne0\). Enclose the selected zeros of \(\re(\mu a^N)\)
+in disjoint closed subintervals of \(J\) with opposite endpoint signs and
+derivative bounded away from zero. By \(C^1(\widetilde J)\) convergence,
+for one small rational \(\eta>0\) the real part of the residue of \(\mu T\,\dd Z/S\) at \(Z=\sqrt h\,\zeta_\eta\)
+has the same endpoint and derivative signs on every subinterval.
+Set \(I=1+\eta J\). At the marked root \(Z=\sqrt h\,\zeta_\eta\ne0\),
+so \(X=(Z+h/Z)/2\) and \(Y=X^b+(Z-h/Z)/(2\ii)\) are finite,
+and the tangent calculation in the proof of Proposition~\ref{pr:transfer}
+gives \(V=-2\ii\zeta_\eta^{1-m}\partial_\zeta B_\eta(\zeta_\eta,t)\ne0\).
+Thus \eqref{eq:mark} holds on the connected open interval
+\(1+\eta\,\operatorname{int}\widetilde J\) containing \(I\).
+
+Since \(SS^\#=|S|^2\) on the real plane, we use the field
+\((-G,E)\) annihilated by
+\begin{equation}\label{eq:field}
+ E\,\dd X+G\,\dd Y=
+ |S|^2\,\dd H-\epsilon\,\im(\mu T S^\#\,\dd Z)
+                   +\epsilon^2 X^D\,\dd X .
+\end{equation}
+Here \(\im\omega=(\omega-\omega^\#)/(2\ii)\) on the two coefficients in
+\(\dd X,\dd Y\), and \(S^\#=\bar S\) at real \(X,Y\). On the real ovals with
+\(h\in I\), \(S\) has no zero, so \(|S|^2\) has a positive minimum.
+At \(\epsilon=0\) this factor multiplies the Hamiltonian field:
+\(\dot X=-2|S|^2v,\ \dot v=2|S|^2X\), hence
+\(\dot Z=2\ii|S|^2 Z\). Write \(Z=\sqrt h\,e^{\ii\theta}\). Substitution of
+\(\dd Z=Z\,\dd h/(2h)+\ii Z\,\dd\theta\) and
+\(\dd X=X\,\dd h/(2h)-v\,\dd\theta\) in \eqref{eq:field} gives
+\begin{align}
+ K_\epsilon&=|S|^2-\epsilon\,\im(\mu T\bar S Z)/(2h)
+                          +\epsilon^2X^{D+1}/(2h),\nonumber\\
+ \dot\theta&=2K_\epsilon,\qquad
+ \frac{\dd h}{\dd\theta}=\epsilon\,
+       \frac{\re(\mu T\bar S Z)+\epsilon X^D v}{K_\epsilon}.
+ \label{eq:angle}
+\end{align}
+Indeed \(\dd X\wedge\dd Y=\tfrac12\,\dd h\wedge\dd\theta\), and
+\(K_\epsilon\) is the coefficient of \(\dd h\) in \eqref{eq:field}.
+On a compact annulus over a slightly larger interval, \(\min|S|>0\). There
+\(K_\epsilon>0\) for small \(\epsilon\). One positive turn from the section
+\(\Sigma=\{Y=X^b,\ X>0\}\) therefore gives the first return.
+Divide the equation for \(\dd h/\dd\theta\) in \eqref{eq:angle} by \(\epsilon\) and
+integrate over that turn. By analytic dependence the limit is the
+integral along the unperturbed oval, where \(\dd Z=\ii Z\,\dd\theta\). Thus
+\[
+ M(h)=\int_0^{2\pi}\re(\mu TZ/S)\,\dd\theta
+     =\im\oint_{H=h}\mu T\,\dd Z/S
+     =2\pi\re\bigl(\mu\,\res_{z(h)} T\,\dd Z/S\bigr).
+\]
+The coefficients of \(T\,\dd Z\) in Definition~\ref{def:class} are
+\((P,Q)=(T(1-\ii bX^{b-1}),\ii T)\), of degree at most \(7b-1\). In \eqref{eq:field}
+the first two summands have coefficient degrees at most \(14b-1\) and
+\(13b-1\), respectively. Since \(\deg H=2b\le D+1\), these degrees satisfy Definition~\ref{def:class}. The term \(\epsilon^2X^D\,\dd X\)
+fixes the field degree at \(D\) for every \(\epsilon\ne0\).
+
+The residue identity and the derivative bound on each bracket give a
+simple zero \(h_j\) in the energy coordinate \(h=1+\eta t\).
+Applying the implicit function theorem to the displacement divided by
+\(\epsilon\) gives a fixed point \(h_j+O(\epsilon)\). Its multiplier is
+\(1+\epsilon M'(h_j)+O(\epsilon^2)\), positive and different from one.
+For every positive \(\epsilon\) below the least of these finitely many
+thresholds the fixed points lie in disjoint annular neighborhoods. The shear is a global
+diffeomorphism, so \(\{H\le h\}\) is a topological disk. Each orbit winds
+once in its own annular neighborhood of a disk boundary, so their interiors
+are strictly nested. The count in \eqref{eq:number} becomes
+\[
+ L(D)=(\lfloor b^2/2\rfloor-1)
+       \max\{0,\lfloor b^2/(64\pi)\rfloor-1\},\qquad
+ \lim_{D\to\infty} L(D)/D^4=K=\frac1{128\pi\,14^4}.
+\]
+The first positive count is \(L(294)=219\) at \(b=21\), and \(c_0=K/2\)
+suffices for all large \(D\). Rational \(R,\eta\) give
+\(S,T\in\mathbb Q(\ii)[X,Y]\), so \(\mu\in\mathbb Q(\ii)\) gives
+\(E,G\in\mathbb Q[X,Y,\epsilon]\) in \eqref{eq:field}.
+The genuine examples give both lower bounds in Theorem~\ref{th:main}.
+
+\section{A finite certificate at degree 24}\label{sec:finite}
+
+Below the threshold \(D=294\) for \(L(D)>0\), take the degree-24 family
+\eqref{eq:field} with
+\[
+ b=n=2,\quad N=9,\quad m=6,\quad e=1,\quad
+ \mu=1,\quad R=15/8,\quad \eta=2^{-200},\quad \epsilon=2^{-750}.
+\]
+For \(h=1+\eta(1/2+u)\), \(|u|\le2^{-68}\), the first return has exactly one
+fixed point, which is attracting. We use exact polynomials and outward-rounded
+420-bit balls.\footnote{PDF attachment \texttt{check.py}, Git blob
+\texttt{b65393307bd1c42bdef7c77d7e4d2f3d7009e446}.}
+Here \(t=1/2+u\) and \(b=2\) replaces \(\lfloor D/14\rfloor\).
+With \(d=13\) from Proposition~\ref{pr:transfer}, \(|S|^2\dd H\) has degree at most \(2d+2b-1=29\). In Lemma~\ref{le:lift} the lift degrees for \(f+vg\) are
+at most \(2+\lfloor6/2\rfloor=5\) and \(2+2+\lfloor5/2\rfloor=6\).
+Substitution adds at most four. Exact expansion gives \(\deg S=\deg T=10\).
+The first two terms of \eqref{eq:field} have degrees at most \(23,21\), the last exactly \(24\).
+
+With \(w=2\ii+RZ\) as in §5, the reference denominator at \(h=1\) and
+independent \(t=1/2\) is
+\(B_0(Z)=\mathcal P(w,1/2)=-(16w^2+1)(512w^2+15w-32)/8192\).
+The root \(w=\ii/4\) corresponds to \(Z=-14\ii/15\).
+In \(w\), its distance from \(2\ii\) is \(7/4\). The radius \(15/8\) encloses the
+nearby branch, while height \(1/16\) on the full arc lies at distance
+at least \(31/16\). On the real bracket \(|Z|=\sqrt h\) maps to
+\(|w-2\ii|=R\sqrt h\in(15/8,19/10)\). This circle encloses the reference
+root \(w=\ii/4\) and excludes \(-\ii/4\) and both real roots. All four distances
+to it exceed \(1/10\). The leading coefficient \(-1\) in \(w\) gives
+\(|B_0(Z)|>10^{-4}\) on \(|Z|=\sqrt h\).
+
+For the coefficient comparison in \(Z\), write \(F=\sum c_{ij}Z^iu^j\) and
+\(\|F\|_r=\sum_{i,j}(|\re c_{ij}|+|\im c_{ij}|)(9/8)^i r^j\),
+which bounds \(|F|\) for \(|Z|\le9/8,\ |u|\le r\). On the physical fibers put
+\(A_f=Z^m T|_{H=h},\ B_f=Z^m S|_{H=h}\).
+The exact coefficient sum gives \(\|B_f-B_0\|_{2^{-68}}<10^{-4}\).
+Since \(\sqrt h<9/8\), by Rouch\'e's theorem \(B_f\) has one simple enclosed zero \(Z(t)\), and \(|B_0(0)|>1\) excludes \(Z(t)=0\).
+
+With \(Z\) unscaled, the residue is \(R_f=A_f/(B_f)_Z\) at the root.
+Evaluating \(T\,\dd Z\) and \(\dd S\) on the fiber tangent as in §2 gives
+\[
+ Z^m U=-2\ii Z A_f,\qquad
+ Z^m V=-2\ii\big(Z(B_f)_Z-mB_f\big).
+\]
+Exact differentiation checks both identities in \(X,Y\).
+At each endpoint and at \(u=0\), eight midpoint Newton steps from
+\(-14\ii/15\) give a center \(Z_c\). For \(B_f(Z_c+\xi,u)=\sum b_k(u)\xi^k\)
+the certificate checks
+\[
+ |b_0|+\sum_{k\ge2}|b_k|\rho^k<|b_1|\rho,
+ \qquad \rho<|Z_c|<1-\rho .
+\]
+Each endpoint disk uses its own \(u=\pm2^{-68}\) and \(\rho=2^{-140}\).
+With \(Z_c\) fixed at the \(u=0\) center and \(\rho=2^{-50}\), ball evaluation
+of every \(b_k(u)\) over \([-2^{-68},2^{-68}]\) certifies one disk for the whole bracket.
+There \(|R_f|>0\), with \(\re R_f>2^{-86}\) on the left and \(\re R_f<-2^{-86}\) on the right.
+Differentiating \(A_f/(B_f)_Z\) with \(Z'=-(B_f)_t/(B_f)_Z\) gives
+\(-1/40000<(\re R_f)'(t)<-1/100000\) throughout the bracket.
+
+For the actual return, \(\lambda=\epsilon/\eta\) rescales \eqref{eq:angle} to
+\(\dd t/\dd\theta=\lambda\Phi_\epsilon\), where
+\(\Phi_\epsilon=(\re(T\bar S Z)+\epsilon X^Dv)/K_\epsilon\).
+Cauchy estimates in \(\lambda\) and \(u\) bound the displacement error and its input derivative.
+For real \(\theta\), extend \(X=\sqrt h\cos\theta,\ v=\sqrt h\sin\theta\)
+in \(u\) using the positive square root at real \(h\).
+Reflection \(F^\#(u)=\overline{F(\bar u)}\) then conjugates the coefficients
+of \(T,S\) and gives \(Z^\#=\sqrt h\,e^{-\ii\theta}\). The real and imaginary
+parts extend as \((F+F^\#)/2\) and \((F-F^\#)/(2\ii)\). For \(|u|\le r=2^{-32}\),
+\(1-\eta<|h|<1+\eta\). Thus \(7/8<|Z|<9/8\) for the coefficient bounds.
+For root separation we use
+\(37/20<R\sqrt{1-\eta}<|w-2\ii|=R\sqrt{|h|}<R\sqrt{1+\eta}<19/10\).
+Every such \(w\) is more than \(1/10\) from every reference root,
+so \(|B_0|>10^{-4}\).
+The finite coefficient tests give
+\[
+ \frac{10^{-4}-\|B_f-B_0\|_r}{(9/8)^m}>2^{-20},\qquad
+ \frac{\max\{\|B_f\|_r,\|A_f\|_r\}}{(7/8)^m}<2^{40}.
+\]
+Dividing by \(Z^m\) gives \(2^{-20}<|S|<2^{40}\) and \(|T|<2^{40}\).
+The same bounds hold for \(S^\#,T^\#\) by reflection.
+For \(|\lambda|\le2^{-180}\) we have
+\(|\epsilon|<2^{-140}\). Since \(|Z|,|Z^\#|,|X|,|v|<2\) and
+\(|1/(2h)|<1\), the change of \(K_\epsilon\) from \(SS^\#\) is bounded by
+\(2^{-140}2^{81}+2^{-280}2^{25}<2^{-41}\).
+Thus \(|K_\epsilon|>2^{-41}\), \(K_\epsilon>0\) on real inputs,
+and \(|\Phi_\epsilon|<2^{130}\).
+
+Since \(2\pi\,2^{-180}2^{130}<2^{-33}\), solutions from \(|u|\le2^{-33}\)
+stay in \(|u|<2^{-32}\) for one turn. The normalized displacement
+\(D_\lambda=\Delta t/(2\pi\lambda)\) extends holomorphically across \(\lambda=0\),
+with \(|D_\lambda|\le2^{130}\) and \(D_0(u)=\re R_f\) for real \(u\).
+At \(\lambda=2^{-550}\), Cauchy's coefficient bounds at radius \(2^{-180}\) give
+\[
+ |D_\lambda(u)-D_0(u)|\le
+    \frac{2^{130}2^{-550}}{2^{-180}-2^{-550}}<2^{-239}.
+\]
+Every real bracket point has a \(2^{-34}\)-disk in \(|u|<2^{-33}\), so
+\(\left|\partial_u[D_\lambda(u)-D_0(u)]\right|<2^{-205}\) by Cauchy's estimate.
+Thus \(D_\lambda\) decreases strictly from positive to negative and its
+unique zero has multiplier \(1+2\pi\lambda D_\lambda'\in(0,1)\).
+Since \(\dot\theta=2K_\epsilon>0\), this is the first return.
+
+\section{What positive regularization preserves}
+In the general family \eqref{eq:field}, every real zero of \(S\) is an equilibrium
+at \(\epsilon=0\). Increasing \(\theta\) orients the common boundary of the fiber disk
+\(|\zeta|\le1\) in the completed sphere and the real disk \(\{H\le h\}\).
+Since \(\zeta^m S\) has one interior zero, \(S\) has winding \(1-m\) on \(|\zeta|=1\).
+For \(m>1\) it vanishes inside the real disk, where the oval is contractible.
+Replacing \(|S|^2\) in \eqref{eq:field} by \(|S|^2+\delta\), \(\delta>0\),
+gives a globally positive Hamiltonian multiplier of the same degree.
+The first variation is \(M_\delta(h)=\im\oint_{H=h}\mu T\bar S\,\dd Z/(|S|^2+\delta)\).
+Since \(\min |S|>0\) on the annulus, the integrand and its energy derivative
+converge uniformly. Thus \(M_\delta\to M\) in \(C^1(I)\). For small
+\(\delta>0\) each bracket from §5 retains its endpoint signs and derivative
+sign, hence a unique simple zero \(h_j(\delta)\to h_j\). For fixed such
+\(\delta\) the hyperbolic cycles persist for all sufficiently small \(\epsilon>0\).
+
+Fix a fiber. In \eqref{eq:cleared} write \(A=A_\eta,\ B=B_\eta\),
+\(d=\deg B\) and \(B^*(\zeta)=\zeta^d\overline{B(1/\bar\zeta)}\).
+On \(|\zeta|=1\), \(S=\zeta^{-m}B\) gives \(\bar S=\zeta^{m-d}B^*\).
+Using \(T=\zeta^{-m}A\), we obtain \(M_\delta\) as the imaginary part of the integral of
+\[
+ \sqrt h\,\mu\,\frac{A B^*}{B B^*+\delta\zeta^d}\,\dd\zeta .
+\]
+At \(\delta=0\) the factor \(B^*\), with its \(d-1\) interior zeros, cancels.
+For \(\delta>0\) the denominator is \(\zeta^d(|B|^2+\delta)\) on the circle,
+so its winding counts \(d\) interior zeros with multiplicity. It is nonzero at \(0\) and at every root of \(B^*\), so \(B^*\) cancels none of its zeros. On this fiber a nonzero root
+of \(A\) can cancel a pole for at most one \(\delta\). Thus for all but
+finitely many \(\delta>0\) this differential has \(d\) interior poles
+with multiplicity. Here \(d\ge2n\) for small \(\eta\), since the coefficient
+of \(\zeta^{2n}\) tends uniformly to \(-R^{2n}\). This pole count leaves open whether another differential represents
+\(M_\delta\) as in \eqref{eq:exact}.
+
+Regularization can move a single pole and change the value at a zero
+of \(M\). For \(H=|Z|^2,\ S=Z-1/2,\ T=S+H-1+\ii\) and \(\mu=1\), the
+first variation near \(h=1\) is \(2\pi(h-1)\). Fix \(h=1\) and set \(\delta=1/4\).
+The cleared denominator is proportional to \(Z^2-3Z+1\), and its inner
+pole moves from \(1/2\) to \((3-\sqrt5)/2\). In the regularized integral
+the term from \(\ii\bar S\) is odd under \(\theta\mapsto2\pi-\theta\).
+Using \(\int_0^{2\pi}(3/2-\cos\theta)^{-1}\,\dd\theta=4\pi/\sqrt5\)
+for the remaining term gives
+\(\int_{H=1}\im(T\bar S\,\dd Z)/(|S|^2+\delta)=-(\pi/2)(3/\sqrt5-1)\ne0\).
+
+For \(K\) independently moving residues the zero condition couples all \(K\)
+values at one energy. What is the sharp count in terms of \(D\) and \(K\)?
+
+\begin{thebibliography}{10}
+\bibitem{BNY}
+G. Binyamini, D. Novikov and S. Yakovenko, On the number of zeros of
+Abelian integrals: A constructive solution of the infinitesimal Hilbert
+sixteenth problem, \emph{Invent. Math.} \textbf{181} (2010),
+\href{https://doi.org/10.1007/s00222-010-0244-0}{227--289}.
+\bibitem{BMNP}
+J. L. Bravo, P. Marde\v si\'c, D. Novikov and J. Pontigo-Herrera,
+Infinitesimal and tangential 16-th Hilbert problem on zero-cycles,
+\emph{Bull. Sci. Math.} \textbf{202} (2025), 103634,
+\href{https://doi.org/10.1016/j.bulsci.2025.103634}{doi:10.1016/j.bulsci.2025.103634}.
+\bibitem{CL}
+C. J. Christopher and N. G. Lloyd, Polynomial systems: a lower bound
+for the Hilbert numbers, \emph{Proc. R. Soc. Lond. A} \textbf{450}
+(1995), 219--224,
+\href{https://doi.org/10.1098/rspa.1995.0081}{doi:10.1098/rspa.1995.0081}.
+\bibitem{DMT}
+P. De Maesschalck and J. Torregrosa, Limit cycles and critical periods with
+non-hyperbolic slow-fast systems, \emph{J. Differential Equations}
+\textbf{433} (2025), 113307, \href{https://doi.org/10.1016/j.jde.2025.113307}{doi:10.1016/j.jde.2025.113307}.
+\bibitem{Fulton}
+W. Fulton, \emph{Intersection Theory}, 2nd ed., Springer, 1998,
+\href{https://doi.org/10.1007/978-1-4612-1700-8}{doi:10.1007/978-1-4612-1700-8}.
+\bibitem{GPT}
+A. Gasull, R. Prohens and J. Torregrosa, Bifurcation of limit cycles from a
+polynomial non-global center, \emph{J. Dynam. Differential Equations}
+\textbf{20} (2008), 945--960, \href{https://doi.org/10.1007/s10884-008-9112-7}{doi:10.1007/s10884-008-9112-7}.
+\bibitem{GM}
+L. Gavrilov and H. Movasati, The infinitesimal 16th Hilbert problem in
+dimension zero, \emph{Bull. Sci. Math.} \textbf{131} (2007), 242--257,
+\href{https://doi.org/10.1016/j.bulsci.2006.04.003}{doi:10.1016/j.bulsci.2006.04.003}.
+\bibitem{Ily}
+Yu. Ilyashenko, Centennial history of Hilbert's 16th problem,
+\emph{Bull. Amer. Math. Soc.} \textbf{39} (2002), 301--354,
+\href{https://doi.org/10.1090/S0273-0979-02-00946-1}{doi:10.1090/S0273-0979-02-00946-1}.
+\bibitem{IS}
+I. Itenberg and E. Shustin, Singular points and limit cycles of planar
+polynomial vector fields, \emph{Duke Math. J.} \textbf{102} (2000), 1--37,
+\href{https://doi.org/10.1215/S0012-7094-00-10211-6}{doi:10.1215/S0012-7094-00-10211-6}.
+\bibitem{LLLZ}
+C. Li, W. Li, J. Llibre and Z. Zhang, Polynomial systems: a lower bound
+for the weakened 16th Hilbert problem, \emph{Extracta Math.} \textbf{16}
+(2001), no.~3, \href{https://ddd.uab.cat/record/110469}{441--447}.
+\bibitem{LCC}
+J. Li, H. S. Y. Chan and K. W. Chung, Some lower bounds for \(H(n)\)
+in Hilbert's 16th problem, \emph{Qual. Theory Dyn. Syst.} \textbf{3}
+(2002), \href{https://doi.org/10.1007/BF02969411}{345--360}.
+\bibitem{LuEdge}
+H. Lu, \href{https://raw.githubusercontent.com/h-lu/hilbert-numbers-single-edge-quartic-lower-bound/ab60c6806c7ffd17a090160d274102164e7dca54/paper.tex}{\emph{A quartic lower bound for nested hyperbolic limit cycles from a single polynomial edge}},
+\href{https://doi.org/10.5281/zenodo.24818843}{preprint, 2026}.
+\bibitem{LNW}
+H. Lu, M. Ni and L. Wu, \emph{A quartic lower bound for Hilbert numbers
+via nested limit cycles}, \href{https://doi.org/10.5281/zenodo.24739282}{preprint},
+\href{https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/releases/tag/v1.1.0}{v1.1.0}, 2026.
+\bibitem{Lundberg}
+E. Lundberg, \emph{A quartic lower bound for the Hilbert number},
+preprint, 2026, \href{https://arxiv.org/abs/2612.01169v1}{arXiv:2612.01169v1}.
+\bibitem{OP}
+S. Orevkov and F. Pakovich, On intersection of lemniscates of rational
+functions, \emph{Arnold Math. J.} \textbf{11} (2025), no.~1, 7--26,
+\href{https://doi.org/10.56994/ARMJ.011.001.002}{doi:10.56994/ARMJ.011.001.002}.
+\bibitem{Otr}
+N. F. Otrokov, On the number of limit cycles of a differential equation in
+the neighborhood of a singular point, \emph{Mat. Sb. (N.S.)}
+\textbf{34(76)} (1954), 127--144 (Russian), \href{https://www.mathnet.ru/eng/sm5240}{Math-Net.Ru: sm5240}.
+\bibitem{PGT}
+S. P\'erez-Gonz\'alez and J. Torregrosa, Simultaneous bifurcation of limit
+cycles from a linear center with extra singular points,
+\emph{Bull. Sci. Math.} \textbf{138} (2014), 124--138,
+\href{https://doi.org/10.1016/j.bulsci.2013.09.004}{doi:10.1016/j.bulsci.2013.09.004}.
+\bibitem{QS}
+C. Qin and X. Sun, Hierarchical Melnikov realization: logarithmic factor
+improvement to Hilbert number lower bounds, preprint, 2026,
+\href{https://arxiv.org/abs/2610.12218v1}{arXiv:2610.12218v1}.
+\end{thebibliography}
+\end{document}

@@ -2,7 +2,7 @@
 
 **Haibo Lu · Shanghai Institute of Technology · Preprint v1.0.1 · 6 December 2026**
 
-[Read the 10-page preprint](paper.pdf) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
+[Read the 10-page preprint](paper.pdf) · [Lean 4 formalization](formalization/README.md) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
 
 **Version note:** v1.0.1 adds the author, date and an AI-use declaration (OpenAI GPT-6.2) to the PDF. The mathematical text, figures, references and certificate are unchanged.
 
@@ -19,7 +19,15 @@ In the class in Definition 1.1, with the paper's explicit degree budget for the 
 - **Finite replay (§6):** in a degree-24 field, at a specified nonzero perturbation, the certificate proves opposite return-displacement signs at the endpoints of an explicit bracket, exactly one fixed point on that bracket, and a multiplier in (0,1). This is a finite-instance check, not the all-degree proof or a claim about orbits elsewhere.
 - **Regularization (§7):** a positive regularization preserves selected cycles in the indicated regime, while the displayed exact single-residue representation generally changes.
 
-## Reproduce the finite certificate
+## Machine-checked results in Lean 4
+
+**Theorem 1.2 is formalized in Lean 4.** The proof covers both versions of the single-residue class and establishes quartic-order lower and upper bounds. The lower bound counts actual same-nest hyperbolic limit cycles, not merely zeros of the first variation.
+
+The numbered supporting results are also covered, including Proposition 3.2 for arbitrary parameter degree. In the separate degree-24 example of §6, Lean verifies an actual isolated attracting limit cycle at the stipulated perturbation ε = 2⁻⁷⁵⁰. The formalization does not cover the §7 regularization discussion or every unnumbered argument.
+
+[Proof map and replay commands](formalization/README.md) · [Lean sources](formalization/SingleResidueQuartic/) · [Pinned project](formalization/lean-toolchain)
+
+## Reproduce the Python finite certificate
 
 From the root, with Python (tested on 3.14.4), install the two pinned dependencies in a virtual environment, then run:
 

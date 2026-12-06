@@ -1,0 +1,218 @@
+'SingleResidueQuartic.Lower.PolynomialTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.parameter_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.coefficient_degree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.input_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.input_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.shiftedLift_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.lifted_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.atParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.atParameter_input' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.atParameter_lifted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.atParameter_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.cleared_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.cleared_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.cleared_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.eval_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.eval_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialTrace.analyticAt_eval_cleared' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.atParameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.S' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.numerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.physicalResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.Valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.clearedDegrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.valid_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.root_analytic_persist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.eval_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.eval_atParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.pullback_atParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.pullback_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.transverse_atParameter' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.transverse_formula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.mk' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.valid' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.coordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.transverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.genuine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.regularCoordinate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.numerator_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.order' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.center' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.analyticElsewhere' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.real_no_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.physicalOvalMark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.coordinate_bounds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.PhysicalOvalMark.unique_physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_at_mark' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.referenceResidue_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.physicalResidue_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_referenceResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.analyticAt_physicalResidue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.compact_transfer' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.mk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.degrees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.reference_analytic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.physical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.residue_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.TransferOn.derivative_uniform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.PolynomialOvalLift.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.polynomial_moving_oval_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.signChanging_subinterval_count_le_residue_degree_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.shiftedLift_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.shiftedLift_C_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.shiftedLift_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.shiftedLift_degree_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.shiftedLift_flatDegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.eval_shiftedLift_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.clearedRestriction_shiftedLift_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.Lower.clearedRestriction_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.eval_clearedRestriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.analyticAt_eval_clearedAffine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.diskRoot_analytic_persist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.analyticAt_polynomial_partial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.uniform_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.uniform_input_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.derivative_fiberPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.hasDerivAt_evalPlane_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.fiberPoint_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.transverse_of_cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.fiberPullback_lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.OvalLift.physical_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.OvalLift.physical_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.OvalLift.physicalOvalMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.OvalLift.residue_zero_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.Lower.OvalLift.compact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SingleResidueQuartic.real_zeroOrder_sum_le_residue_degree_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.sum_real_order_le_residue_degree_product' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'SingleResidueQuartic.residueDegreeBudget_eq_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PaperLib.AlgebraicGeometry.AffineSpace.card_le_prod_totalDegree_of_isIsolatedZero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

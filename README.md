@@ -4,9 +4,9 @@
 
 **Haibo Lu · Shanghai Institute of Technology · Preprint v1.0.1 · 6 December 2026**
 
-[Read the 10-page preprint](paper.pdf) · [Lean 4 formalization](formalization/README.md) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
+[Read the 10-page preprint](paper.pdf) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24890298) · [Lean 4 formalization](formalization/README.md) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
 
-**Version note:** v1.0.1 adds the author, date and an AI-use declaration (OpenAI GPT-6.2) to the PDF. The mathematical text, figures, references and certificate are unchanged.
+**Main result:** for the single-residue classes defined in the paper, quartic growth is sharp. A single moving pole produces nested hyperbolic limit cycles, and Lean 4 checks the upper and lower bounds of quartic order in Theorem 1.2.
 
 ## The question and the answer
 
@@ -52,4 +52,6 @@ Run `python3 -m pip install -r requirements-build.txt`, then `make pdf`. This al
 
 The paper compares the mechanism and its scope with [Lundberg's preprint](https://arxiv.org/abs/2612.01169v1), the [two-edge quartic construction](https://doi.org/10.5281/zenodo.24739282), and the [single-edge waterdrop construction](https://doi.org/10.5281/zenodo.24818843). These are lower-bound comparisons, not instances of the upper bound without matching Definition 1.1.
 
-**Suggested citation:** Haibo Lu, *Quartic growth for first variations given by one moving residue*, preprint, v1.0.1 (2026).
+**Version note:** v1.0.1 adds the author, date and an AI-use declaration (OpenAI GPT-6.2) to the PDF. The mathematical text, figures, references and certificate are unchanged.
+
+**Suggested citation:** Haibo Lu, *Quartic growth for first variations given by one moving residue*, preprint, v1.0.1 (2026). [Zenodo DOI](https://doi.org/10.5281/zenodo.24890298).

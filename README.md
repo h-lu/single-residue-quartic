@@ -1,5 +1,7 @@
 # Quartic growth for first variations given by one moving residue
 
+[![Lean proof checks](https://github.com/h-lu/single-residue-quartic/actions/workflows/lean-ci.yml/badge.svg?branch=main)](https://github.com/h-lu/single-residue-quartic/actions/workflows/lean-ci.yml)
+
 **Haibo Lu · Shanghai Institute of Technology · Preprint v1.0.1 · 6 December 2026**
 
 [Read the 10-page preprint](paper.pdf) · [Lean 4 formalization](formalization/README.md) · [Finite certificate](check.py) · [Expected replay output](expected.txt) · [File checksums](SHA256SUMS)
@@ -26,6 +28,8 @@ In the class in Definition 1.1, with the paper's explicit degree budget for the 
 The numbered supporting results are also covered, including Proposition 3.2 for arbitrary parameter degree. In the separate degree-24 example of §6, Lean verifies an actual isolated attracting limit cycle at the stipulated perturbation ε = 2⁻⁷⁵⁰. The formalization does not cover the §7 regularization discussion or every unnumbered argument.
 
 [Proof map and replay commands](formalization/README.md) · [Lean sources](formalization/SingleResidueQuartic/) · [Pinned project](formalization/lean-toolchain)
+
+GitHub Actions replays the pinned Lean proofs and checks the expected axiom records. The badge above links to the run history.
 
 ## Reproduce the Python finite certificate
 

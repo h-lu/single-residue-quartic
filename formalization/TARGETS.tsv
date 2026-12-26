@@ -1,0 +1,54 @@
+index	paper	declaration	statement	proof
+1	Theorem 1.2	SingleResidueQuartic.Lower.genuine_quartic_growth	Registry/Challenge.lean#L200	SingleResidueQuartic/LowerGrowth.lean#L65
+2	Theorem 1.2	SingleResidueQuartic.Lower.relaxed_quartic_growth	Registry/Challenge.lean#L207	SingleResidueQuartic/LowerGrowth.lean#L76
+3	Definition 1.1 and §2	SingleResidueQuartic.ResidueReturnFamily.exists_small_actualReturn_count	Registry/Challenge.lean#L216	SingleResidueQuartic/ReturnBound.lean#L127
+4	Definition 1.1 and §2	SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_four_degree_bound	Registry/Challenge.lean#L222	SingleResidueQuartic/ReturnBound.lean#L143
+5	Definition 1.1 and §2	SingleResidueQuartic.fixedPointSup_le_zeroOrderSup	Registry/Challenge.lean#L226	SingleResidueQuartic/ReturnBound.lean#L174
+6	Definition 1.1 and §2	SingleResidueQuartic.zeroOrderSup_le_four_degree_bound	Registry/Challenge.lean#L229	SingleResidueQuartic/ReturnBound.lean#L180
+7	(1.1), (1.2)	SingleResidueQuartic.exists_marked_polynomial_fiber_residue	Registry/Challenge.lean#L236	SingleResidueQuartic/PolynomialResidue.lean#L80
+8	(1.1), (1.2)	SingleResidueQuartic.realResidueLevel_eq_marked_fiber_residue	Registry/Challenge.lean#L243	SingleResidueQuartic/PairedOrder.lean#L53
+9	(1.1), (1.2)	SingleResidueQuartic.totalDegree_pos_of_transverse	Registry/Challenge.lean#L256	SingleResidueQuartic/UpperBound.lean#L24
+10	Proposition 2.1	SingleResidueQuartic.real_zeroOrder_sum_le_residue_degree_product	Registry/Challenge.lean#L272	SingleResidueQuartic/UpperBound.lean#L131
+11	Proposition 2.1	SingleResidueQuartic.signChanging_subinterval_count_le_residue_degree_product	Registry/Challenge.lean#L279	SingleResidueQuartic/UpperSignChanges.lean#L21
+12	§2, real mark	SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_diagonal_bound	Registry/Challenge.lean#L299	SingleResidueQuartic/DiagonalBound.lean#L243
+13	§2, real mark	SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_four_square_bound	Registry/Challenge.lean#L303	SingleResidueQuartic/DiagonalBound.lean#L250
+14	§2, real mark	SingleResidueQuartic.ResidueReturnFamily.fixedPointLimsup_le_diagonal_bound	Registry/Challenge.lean#L306	SingleResidueQuartic/DiagonalBound.lean#L258
+15	Lemma 3.1	SingleResidueQuartic.Lower.eval_shiftedLift_div	Registry/Challenge.lean#L363	SingleResidueQuartic/LowerTraceLift.lean#L396
+16	Lemma 3.1	SingleResidueQuartic.Lower.shiftedLift_add	Registry/Challenge.lean#L368	SingleResidueQuartic/LowerTraceLift.lean#L357
+17	Lemma 3.1	SingleResidueQuartic.Lower.shiftedLift_C_mul	Registry/Challenge.lean#L371	SingleResidueQuartic/LowerTraceLift.lean#L361
+18	Lemma 3.1	SingleResidueQuartic.Lower.shiftedLift_degree	Registry/Challenge.lean#L374	SingleResidueQuartic/LowerTraceLift.lean#L365
+19	Lemma 3.1	SingleResidueQuartic.Lower.shiftedLift_degree_sharp	Registry/Challenge.lean#L377	SingleResidueQuartic/LowerTraceLift.lean#L411
+20	Lemma 3.1	SingleResidueQuartic.Lower.shiftedLift_flatDegree	Registry/Challenge.lean#L380	SingleResidueQuartic/LowerTraceLift.lean#L371
+21	Proposition 3.2	SingleResidueQuartic.Lower.OvalLift.pullback_eq	Registry/Challenge.lean#L485	SingleResidueQuartic/LowerMovingOval.lean#L188
+22	Proposition 3.2	SingleResidueQuartic.Lower.PolynomialTrace.input_degree	Registry/Challenge.lean#L501	SingleResidueQuartic/LowerPolynomialTrace.lean#L53
+23	Proposition 3.2	SingleResidueQuartic.Lower.polynomial_moving_oval_transfer	Registry/Challenge.lean#L572	SingleResidueQuartic/LowerPolynomialOval.lean#L411
+24	Lemma 4.1	SingleResidueQuartic.Lower.pencil_natDegree	Registry/Challenge.lean#L605	SingleResidueQuartic/LowerPencil.lean#L78
+25	Lemma 4.1	SingleResidueQuartic.Lower.exists_heightBranch	Registry/Challenge.lean#L644	SingleResidueQuartic/LowerBranch.lean#L42
+26	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.pencil_root	Registry/Challenge.lean#L647	SingleResidueQuartic/LowerBranch.lean#L87
+27	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.exists_enclosing_radius	Registry/Challenge.lean#L655	SingleResidueQuartic/LowerBranch.lean#L191
+28	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.parameters_compact	Registry/Challenge.lean#L659	SingleResidueQuartic/LowerReadout.lean#L33
+29	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.parameters_connected	Registry/Challenge.lean#L662	SingleResidueQuartic/LowerReadout.lean#L36
+30	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.markedPencilRoot_parameter	Registry/Challenge.lean#L665	SingleResidueQuartic/LowerReadout.lean#L84
+31	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.markedRoot_analytic	Registry/Challenge.lean#L669	SingleResidueQuartic/LowerReadout.lean#L102
+32	Lemma 4.1	SingleResidueQuartic.Lower.HeightBranch.exists_simple_crossings	Registry/Challenge.lean#L673	SingleResidueQuartic/LowerReadout.lean#L276
+33	Lemma 4.1	SingleResidueQuartic.Lower.exists_frozen_circle_witness	Registry/Challenge.lean#L712	SingleResidueQuartic/LowerMilestone.lean#L75
+34	Theorem 1.2, §5	SingleResidueQuartic.Lower.regularAnnulus_nonsingular	Registry/Challenge.lean#L775	SingleResidueQuartic/LowerGenuineFamily.lean#L62
+35	Theorem 1.2, §5	SingleResidueQuartic.Lower.anglePoint_range	Registry/Challenge.lean#L780	SingleResidueQuartic/LowerGenuineFamily.lean#L21
+36	Theorem 1.2, §5	SingleResidueQuartic.Lower.OvalLift.angularVariation_eq_contour	Registry/Challenge.lean#L800	SingleResidueQuartic/LowerReturnResidue.lean#L129
+37	Theorem 1.2, §5	SingleResidueQuartic.Lower.OvalLift.circleIntegral_clearedDifferential	Registry/Challenge.lean#L806	SingleResidueQuartic/LowerReturnResidue.lean#L89
+38	Theorem 1.2, §5	SingleResidueQuartic.Lower.OvalLift.actual_firstVariation_eq_residue	Registry/Challenge.lean#L811	SingleResidueQuartic/LowerReturnResidue.lean#L205
+39	Theorem 1.2, §5	SingleResidueQuartic.Lower.quarticIndex_card	Registry/Challenge.lean#L892	SingleResidueQuartic/LowerQuarticCycles.lean#L27
+40	Theorem 1.2, §5	SingleResidueQuartic.Lower.exists_frozen_quartic_cycles	Registry/Challenge.lean#L894	SingleResidueQuartic/LowerQuarticCycles.lean#L74
+41	Theorem 1.2, §5	SingleResidueQuartic.Lower.FrozenQuarticCycles.regularAnnulus	Registry/Challenge.lean#L899	SingleResidueQuartic/LowerQuarticCycles.lean#L224
+42	Theorem 1.2, §5	SingleResidueQuartic.Lower.FrozenQuarticCycles.physical_contour	Registry/Challenge.lean#L903	Registry/Solution.lean#L28
+43	Theorem 1.2, §5	SingleResidueQuartic.Lower.FrozenQuarticCycles.actual_nested_limit_cycles	Registry/Challenge.lean#L908	SingleResidueQuartic/LowerQuarticCycles.lean#L240
+44	Theorem 1.2, §5	SingleResidueQuartic.Lower.FrozenQuarticCycles.count_actual_fixed_points	Registry/Challenge.lean#L916	SingleResidueQuartic/LowerQuarticCycles.lean#L252
+45	Theorem 1.2, §5	SingleResidueQuartic.Lower.FrozenQuarticCycles.limsup_lower	Registry/Challenge.lean#L919	SingleResidueQuartic/LowerQuarticCycles.lean#L264
+46	Theorem 1.2, §5	SingleResidueQuartic.Lower.quarticCount_le_genuine_fixedPointSup	Registry/Challenge.lean#L922	SingleResidueQuartic/LowerQuarticCycles.lean#L277
+47	Theorem 1.2, §5	SingleResidueQuartic.Lower.quarticCount_le_relaxed_fixedPointSup	Registry/Challenge.lean#L925	SingleResidueQuartic/LowerQuarticCycles.lean#L284
+48	§5, L(D)	SingleResidueQuartic.Lower.quarticCount_growth	Registry/Challenge.lean#L928	SingleResidueQuartic/LowerGrowth.lean#L16
+49	§5, L(D)	SingleResidueQuartic.Lower.quarticCount_pos_of_large	Registry/Challenge.lean#L931	SingleResidueQuartic/LowerGrowth.lean#L42
+50	§5, L(D)	SingleResidueQuartic.Lower.quarticCount_eq_paper	Registry/Challenge.lean#L934	SingleResidueQuartic/LowerCountLimit.lean#L29
+51	§5, L(D)	SingleResidueQuartic.Lower.quarticCount_tendsto	Registry/Challenge.lean#L941	SingleResidueQuartic/LowerCountLimit.lean#L81
+52	§6	SingleResidueQuartic.Finite24.physical_certificate	Registry/Challenge.lean#L956	Registry/Solution.lean#L53
+53	Definition check for §§3–5	SingleResidueQuartic.residue_formula	Registry/Challenge.lean#L986	Registry/Solution.lean#L110

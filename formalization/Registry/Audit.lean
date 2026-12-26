@@ -1,0 +1,57 @@
+module
+
+import Registry.Solution
+
+#print axioms SingleResidueQuartic.Lower.genuine_quartic_growth
+#print axioms SingleResidueQuartic.Lower.relaxed_quartic_growth
+#print axioms SingleResidueQuartic.ResidueReturnFamily.exists_small_actualReturn_count
+#print axioms SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_four_degree_bound
+#print axioms SingleResidueQuartic.fixedPointSup_le_zeroOrderSup
+#print axioms SingleResidueQuartic.zeroOrderSup_le_four_degree_bound
+#print axioms SingleResidueQuartic.exists_marked_polynomial_fiber_residue
+#print axioms SingleResidueQuartic.realResidueLevel_eq_marked_fiber_residue
+#print axioms SingleResidueQuartic.totalDegree_pos_of_transverse
+#print axioms SingleResidueQuartic.real_zeroOrder_sum_le_residue_degree_product
+#print axioms SingleResidueQuartic.signChanging_subinterval_count_le_residue_degree_product
+#print axioms SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_diagonal_bound
+#print axioms SingleResidueQuartic.ResidueReturnFamily.zeroOrders_le_four_square_bound
+#print axioms SingleResidueQuartic.ResidueReturnFamily.fixedPointLimsup_le_diagonal_bound
+#print axioms SingleResidueQuartic.Lower.eval_shiftedLift_div
+#print axioms SingleResidueQuartic.Lower.shiftedLift_add
+#print axioms SingleResidueQuartic.Lower.shiftedLift_C_mul
+#print axioms SingleResidueQuartic.Lower.shiftedLift_degree
+#print axioms SingleResidueQuartic.Lower.shiftedLift_degree_sharp
+#print axioms SingleResidueQuartic.Lower.shiftedLift_flatDegree
+#print axioms SingleResidueQuartic.Lower.OvalLift.pullback_eq
+#print axioms SingleResidueQuartic.Lower.PolynomialTrace.input_degree
+#print axioms SingleResidueQuartic.Lower.polynomial_moving_oval_transfer
+#print axioms SingleResidueQuartic.Lower.pencil_natDegree
+#print axioms SingleResidueQuartic.Lower.exists_heightBranch
+#print axioms SingleResidueQuartic.Lower.HeightBranch.pencil_root
+#print axioms SingleResidueQuartic.Lower.HeightBranch.exists_enclosing_radius
+#print axioms SingleResidueQuartic.Lower.HeightBranch.parameters_compact
+#print axioms SingleResidueQuartic.Lower.HeightBranch.parameters_connected
+#print axioms SingleResidueQuartic.Lower.HeightBranch.markedPencilRoot_parameter
+#print axioms SingleResidueQuartic.Lower.HeightBranch.markedRoot_analytic
+#print axioms SingleResidueQuartic.Lower.HeightBranch.exists_simple_crossings
+#print axioms SingleResidueQuartic.Lower.exists_frozen_circle_witness
+#print axioms SingleResidueQuartic.Lower.regularAnnulus_nonsingular
+#print axioms SingleResidueQuartic.Lower.anglePoint_range
+#print axioms SingleResidueQuartic.Lower.OvalLift.angularVariation_eq_contour
+#print axioms SingleResidueQuartic.Lower.OvalLift.circleIntegral_clearedDifferential
+#print axioms SingleResidueQuartic.Lower.OvalLift.actual_firstVariation_eq_residue
+#print axioms SingleResidueQuartic.Lower.quarticIndex_card
+#print axioms SingleResidueQuartic.Lower.exists_frozen_quartic_cycles
+#print axioms SingleResidueQuartic.Lower.FrozenQuarticCycles.regularAnnulus
+#print axioms SingleResidueQuartic.Lower.FrozenQuarticCycles.physical_contour
+#print axioms SingleResidueQuartic.Lower.FrozenQuarticCycles.actual_nested_limit_cycles
+#print axioms SingleResidueQuartic.Lower.FrozenQuarticCycles.count_actual_fixed_points
+#print axioms SingleResidueQuartic.Lower.FrozenQuarticCycles.limsup_lower
+#print axioms SingleResidueQuartic.Lower.quarticCount_le_genuine_fixedPointSup
+#print axioms SingleResidueQuartic.Lower.quarticCount_le_relaxed_fixedPointSup
+#print axioms SingleResidueQuartic.Lower.quarticCount_growth
+#print axioms SingleResidueQuartic.Lower.quarticCount_pos_of_large
+#print axioms SingleResidueQuartic.Lower.quarticCount_eq_paper
+#print axioms SingleResidueQuartic.Lower.quarticCount_tendsto
+#print axioms SingleResidueQuartic.Finite24.physical_certificate
+#print axioms SingleResidueQuartic.residue_formula

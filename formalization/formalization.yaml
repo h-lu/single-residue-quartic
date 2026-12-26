@@ -1,0 +1,132 @@
+version: "v0.4"
+project:
+  name: Quartic growth for first variations given by one moving residue
+  authors: [Haibo Lu]
+  responsible_maintainers: [Haibo Lu]
+  license: Apache-2.0
+  description: >-
+    For a planar polynomial perturbation of degree at most D, consider a
+    regular energy interval where the first variation of the return is a
+    positive analytic multiple of a real level of one marked moving residue.
+    Under the stated degree bounds on the energy and the rational form, the
+    supremum of the right limsup of distinct fixed-point counts is at most
+    the supremum of zero counts with multiplicity, which is at most
+    4D³(D+1). Both grow as D⁴, whether or not nonvanishing of the residue
+    is required. For each sufficiently large D one rational polynomial
+    family realizes quartically many simple zeros and nested hyperbolic
+    limit cycles for every sufficiently small positive perturbation. The
+    proofs include intersection and sign-change bounds, a trace lift,
+    transfer to moving ovals, oscillation of a marked root and the limit
+    of the constructed count divided by D⁴. A separate degree-24 example
+    at ε = 2⁻⁷⁵⁰ has an isolated attracting cycle with a unique return
+    fixed point on the specified bracket.
+sources:
+  - title: Quartic growth for first variations given by one moving residue
+    authors: [Haibo Lu]
+    id: https://doi.org/10.5281/zenodo.24890298
+    type: paper
+    relationship: formalizes
+    license: CC-BY-4.0
+    location: "v1.0.1, Definition 1.1, Theorem 1.2, §§2–5, and the example in §6"
+    note: >-
+      Compared with the copies of paper.tex and paper.pdf at the repository
+      root. The identifier and version follow the published repository.
+      The earlier reference snapshot is retained under reference/.
+related_formalizations:
+  - id: https://github.com/h-lu/single-residue-quartic/tree/2ebf9f1dc77aabd19a17ff2c3f3bcefe58f1a434/formalization
+    relationship: builds-on
+    note: The complete earlier development is included here with its proof sources.
+  - id: https://github.com/google-deepmind/formal-papers/tree/91adefe6461210c45db016e24d90cbff62062886/PaperLib
+    relationship: builds-on
+    note: Five PaperLib modules for Bézout and isolated zeros, under Apache-2.0.
+  - id: https://github.com/h-lu/hilbert-numbers-quartic-lower-bound/tree/73b99b9b0e9de810eb5eb2ce2385637cd2f86519/formalization
+    relationship: builds-on
+    note: Five modules for clocks, radial graphs and nesting, under Apache-2.0.
+  - id: https://github.com/h-lu/hilbert-numbers-single-edge-quartic-lower-bound/tree/ab60c6806c7ffd17a090160d274102164e7dca54/formalization
+    relationship: adapts
+    note: >-
+      The historical reuse record identifies this public packaging of
+      Waterdrop. Adaptations use the author's development revision
+      84dbbc8072c30252596b8d3a39df5134a856314b. File hashes are in REUSE.md.
+  - id: https://github.com/TauCetiProject/TauCeti/tree/aa3cfad1274c06cff25f2b58848498b3c3f68d0f
+    relationship: builds-on
+    note: >-
+      Analysis and ODE results in the proof. The statement reproduces
+      the residue definition under Apache-2.0 without importing Tau Ceti.
+classification:
+  arxiv: [math.DS]
+  msc2020: ["34C07"]
+status:
+  scope: >-
+    Both variants of Theorem 1.2 and its simultaneous realization,
+    the numbered supporting results and the separate finite example.
+    TARGETS.tsv gives the 52 mathematical statements in order, followed by
+    a check of the full residue formula. ALIGNMENT.md explains the
+    hypotheses. Section 7 and the open question are excluded.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: SingleResidueQuartic.Lower.genuine_quartic_growth
+      file: SingleResidueQuartic/LowerGrowth.lean
+      comparator_config: comparator.json
+    - declaration: SingleResidueQuartic.Lower.relaxed_quartic_growth
+      file: SingleResidueQuartic/LowerGrowth.lean
+      comparator_config: comparator.json
+    - declaration: SingleResidueQuartic.Lower.exists_frozen_quartic_cycles
+      file: SingleResidueQuartic/LowerQuarticCycles.lean
+      comparator_config: comparator.json
+    - declaration: SingleResidueQuartic.Lower.FrozenQuarticCycles.actual_nested_limit_cycles
+      file: SingleResidueQuartic/LowerQuarticCycles.lean
+      comparator_config: comparator.json
+    - declaration: SingleResidueQuartic.Finite24.physical_certificate
+      file: Registry/Solution.lean
+      comparator_config: comparator.json
+automation:
+  methods:
+    - method: agent
+      tool_setup: >-
+        Prior Lean development with automated proof work and scripted
+        regressions, kernel replay and axiom checks. A complete historical
+        model attribution is unavailable in the public source snapshot.
+    - method: agent
+      framework: OpenAI Codex
+      models: ["GPT-6"]
+      tool_setup: >-
+        Source comparison, separate statement and proof exports,
+        module compatibility, metadata and local verification with Lean 4.36.0.
+      prompting_notes: >-
+        Retain the existing proofs and their full claims. Expose the
+        contour identity and the physical certificate from their existing
+        components. Keep each statement independent of the proof modules.
+  notes: >-
+    The paper credits GPT-6.2 for manuscript assistance and records the
+    author's review of the manuscript. This disclosure concerns the paper.
+fidelity:
+  divergences: >-
+    For the upper bound, Lean uses periodic reference trajectories with
+    nonsingular launches and a section parametrized by energy. A separate
+    connected annulus and a global first-integral equation are unnecessary
+    for that estimate. The lower witness exhibits a regular connected band.
+    Degree caps hold for total coefficient functions with analytic germs at
+    zero. Counts use extended naturals. The explicit growth threshold is
+    D ≥ 448. The asymptotic coefficient concerns the constructed count only.
+    The degree-24 uniqueness claim is local to the bracket.
+    The sole definition_names entry, TauCeti.Contour.residue, has a
+    module-private proof in the library. Target 53, residue_formula,
+    fixes its value for every function and point, including the default
+    zero, by equality with the full expression in the Challenge.
+    See ALIGNMENT.md.
+review:
+  status: self-assessed
+  notes: >-
+    Source and statement comparison and local machine checks are documented
+    with the candidate. There is no claim of independent human peer review,
+    author verification of this packaging, or registry acceptance.
+alignment:
+  namespace: SingleResidueQuartic
+  document: ALIGNMENT.md
+  declarations: TARGETS.tsv
+acknowledgements: >-
+  Mathlib, Tau Ceti, Google DeepMind's PaperLib and the earlier planar
+  developments are identified by revision and terms in REUSE.md.
